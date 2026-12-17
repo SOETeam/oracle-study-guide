@@ -1,0 +1,696 @@
+{
+  "topic": {
+    "id": "legal-aid-saginaw",
+    "title": "Free Legal Aid \u2014 Saginaw MI",
+    "description": "Verified free and low-cost legal help for Saginaw and the surrounding counties \u2014 the legal aid law firm, two free self-help centers, statewide advice hotlines, senior and disability programs, lawyer referral with fee waivers, and the county courts' own contacts \u2014 read from official pages on 2026-12-17.",
+    "icon": "\u2696\ufe0f",
+    "focus": "10 verified resources \u00b7 official pages read 2026-12-17",
+    "keyTerms": [
+      "LSEM",
+      "CALL",
+      "Legal Navigator",
+      "Guide to Legal Help",
+      "Lawyer Referral Service",
+      "fee waiver",
+      "self-help center",
+      "brief service"
+    ],
+    "subtopics": [
+      "Start Here \u2014 Free Doorways",
+      "Advice Lines & Specialty Help",
+      "When Free Aid Can't Take It"
+    ],
+    "levels": {
+      "beginner": {
+        "label": "Beginner \ud83c\udf31",
+        "tagline": "Where a Saginaw resident starts: free self-help centers, the free legal aid law firm, and the statewide doorways. Every claim was read from an official page on 2026-12-17.",
+        "goals": [
+          "Match your legal problem to the right free entry point in Saginaw",
+          "Know what self-help center staff can and cannot do for you",
+          "Reach Legal Services of Eastern Michigan and pass its screening",
+          "Use Michigan Legal Help and 211 when you do not know where to start"
+        ],
+        "concepts": [
+          {
+            "title": "Michigan Legal Help \u2014 the free starting point",
+            "text": "Before anything else, Michigan Legal Help is the free website for people handling [legal matters without a lawyer](https://michiganlegalhelp.org/): plain-language guides, court forms, and DIY tools for housing, family, protection orders, and more.\n\n- Guide to Legal Help \u2014 an interactive tool that asks about your problem, your county, and your income, then matches you to the legal aid organization that serves you \u2014 the fastest way to see whether you qualify for free representation\n\n- Self-help center map \u2014 an interactive map of every Legal Self-Help Center in Michigan, so you can find the one closest to the courthouse where you file\n\n- Spanish version \u2014 the site is available in Spanish at michiganlegalhelp.org/es\n\n\u26a0 The site gives legal information, not legal advice, and is not a substitute for having a lawyer.\n\n[V 2026-12-17] https://michiganlegalhelp.org/"
+          },
+          {
+            "title": "Legal Services of Eastern Michigan (LSEM) \u2014 Saginaw office",
+            "text": "LSEM is the free civil legal aid law firm for Saginaw. Its **Saginaw office** provides free representation in civil matters to low-income people.\n\n- Area served \u2014 the Saginaw office serves Saginaw, Bay, Arenac, Clare, Gladwin, Gratiot, Isabella, Midland, Sanilac and Tuscola counties. Huron County is served by LSEM's Flint office.\n\n- Address \u2014 301 E Genesee Ave, 5th Floor of the Commerce Building, Saginaw, MI 48607\n\n- Phone \u2014 1-800-322-4512, Monday through Friday between 9 AM and 5 PM\n\n- Walk-ins \u2014 Monday, Tuesday and Wednesday 9:30 AM-12:30 PM and 1:30-3:30 PM; Thursday 9:30 AM-12:30 PM; Friday closed to walk-ins with virtual assistance available\n\n- Screening \u2014 you must go through a screening process first to determine eligibility and clarify the facts of your case; representation is not guaranteed\n\n\u26a0 LSEM may refer you to its screening partner, the Counsel & Advocacy Law Line (CALL) at 1-888-783-8190, to start intake.\n\n[V 2026-12-17] https://lsem-mi.org/contact-us/ and https://michiganlegalhelp.org/find-lawyer/legal-services-of-eastern-michigan-saginaw"
+          },
+          {
+            "title": "Two free self-help centers in Saginaw",
+            "text": "Saginaw has two walk-in centers where trained staff help you help yourself \u2014 free.\n\n- Saginaw Court Legal Self-Help Center \u2014 Saginaw County Courthouse, Lower Level, 111 S Michigan Ave, Saginaw MI 48602 \u2014 hours Monday-Friday 8:00 AM-4:30 PM (hours may vary) \u2014 walk-in service, no appointment \u2014 free including copies needed in your court proceedings \u2014 help with court forms for civil, family, landlord/tenant, small claims, personal protection order (PPO) and traffic/criminal matters \u2014 public computer kiosks, scanners and printers \u2014 referrals to legal aid organizations \u2014 email shc@saginawcounty.com \u2014 no electronic filing: bring documents to file in person\n\n- Saginaw County Legal Self-Help Center at Hoyt Library \u2014 505 Janes Ave, Saginaw MI 48607, (989) 755-0904 \u2014 navigator librarians help you use the Michigan Legal Help website and Westlaw \u2014 open during regular library hours \u2014 resources are free; printing is 15 cents per page\n\n\u26a0 Legal Navigators provide legal information, not legal advice, and cannot represent you in court.\n\n[V 2026-12-17] https://saginawcountymi.gov/courts-public-safety/courts/saginaw-county-legal-self-help-center/ ; https://michiganlegalhelp.org/self-help-centers/saginaw-court-legal-self-help-center ; https://www.saginawlibrary.org/services/legal-self-help"
+          },
+          {
+            "title": "Michigan 2-1-1 \u2014 the 24/7 referral line",
+            "text": "If you are not sure whether your problem is even a legal one, start with 2-1-1.\n\n- Dial 211 or 844-875-9211 \u2014 free, confidential, available 24 hours a day, 7 days a week, 365 days a year, with help in 180+ languages \u2014 you can also text your zip code to 898211\n\n- What it does \u2014 referrals for food, housing, utilities, and community services; it is a referral service, not legal advice\n\n[V 2026-12-17] https://mi211.org/"
+          }
+        ],
+        "examples": [
+          {
+            "title": "Eviction paperwork, no lawyer",
+            "text": "Bring the eviction paperwork to the courthouse Self-Help Center (Lower Level, 111 S Michigan Ave) during 8:00 AM-4:30 PM weekdays. Staff help you complete the court forms free, and if you need a lawyer to fight it, call LSEM at 1-800-322-4512 \u2014 urgent housing problems also waive the State Bar referral fee (see the advanced level)."
+          },
+          {
+            "title": "Do not know where to start at all",
+            "text": "Run the Guide to Legal Help at michiganlegalhelp.org first. It matches your problem and county to the right legal aid organization, so you call the right door the first time."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": "Expecting a lawyer from the Self-Help Center",
+            "text": "\u26a0 Center staff and library navigators give legal information and form help \u2014 they cannot give legal advice or represent you. If you need a lawyer, use the Guide to Legal Help or call LSEM."
+          },
+          {
+            "title": "Assuming e-filing is available",
+            "text": "\u26a0 The courthouse Self-Help Center does not offer electronic filing (MiFILE) for Saginaw court cases \u2014 complete your documents there or at home, then bring them to the courthouse to file in person."
+          }
+        ],
+        "exercises": [
+          {
+            "title": "Pick your door",
+            "text": "Write down your legal problem in one sentence, then decide: is it a form question (Self-Help Center), a representation question (LSEM), or a not-sure question (211 or the Guide to Legal Help)?"
+          },
+          {
+            "title": "Check one claim yourself",
+            "text": "Open one URL in this level and confirm the hours or phone number still match what is written here; note the date you checked."
+          }
+        ]
+      },
+      "intermediate": {
+        "label": "Intermediate \ud83d\udcc8",
+        "tagline": "Free advice lines and specialty help: who answers the phone, what they handle, and the eligibility fine print. Read from official pages on 2026-12-17.",
+        "goals": [
+          "Use the CALL hotline and its online application",
+          "Reach the right specialty program: seniors, disability, or county aging services",
+          "Know which old numbers are dead so you do not waste a call",
+          "Understand what brief service means versus full representation"
+        ],
+        "concepts": [
+          {
+            "title": "Counsel & Advocacy Law Line (CALL) \u2014 Lakeshore Legal Aid",
+            "text": "CALL is a statewide, attorney-staffed hotline for people with low income and seniors (60+), and Saginaw County is in its served area.\n\n- Contact \u2014 call 1-888-783-8190 or apply online at [lakeshorelegalaid.org](https://lakeshorelegalaid.org/find-legal-help/) \u2014 Lakeshore Legal Aid has no walk-in office in Saginaw County, so people in Saginaw use the phone line or the online application\n\n- Hours \u2014 Monday, Tuesday and Thursday 9 AM-5 PM; Wednesday 9 AM-6 PM; Friday 9 AM-1 PM\n\n- What they do \u2014 free legal information, advice, brief service, and referrals; CALL attorneys regularly resolve consumer, education, employment, health and housing disputes, secure and protect public benefits, and guide self-represented litigants through domestic, housing and other civil actions\n\n- Intake role \u2014 CALL is also LSEM's screening partner: it screens callers and refers cases needing full representation back to legal aid programs\n\n\u26a0 Eligible clients get advice and brief services; callers who do not qualify are offered private-bar and social-service referrals.\n\n[V 2026-12-17] https://lakeshorelegalaid.org/find-legal-help/ and https://michiganlegalhelp.org/find-lawyer/counsel-advocacy-law-line"
+          },
+          {
+            "title": "Region VII Area Agency on Aging \u2014 free legal clinics",
+            "text": "Region VII Area Agency on Aging provides free legal consultation and referral clinics for the region.\n\n- Appointments \u2014 call 1-800-858-1637 or 989-893-4506 and ask for an Information & Assistance specialist about the free legal program\n\n- Eligibility \u2014 neither the Saginaw County Commission on Aging page nor the Region VII brochure states an age or income requirement for the legal clinics, so ask about eligibility when you call\n\n- Area \u2014 Region VII serves Bay, Clare, Gladwin, Gratiot, Huron, Isabella, Midland, Saginaw, Sanilac and Tuscola counties and the City of Saginaw\n\n- Phones answered \u2014 Monday-Friday 8:30-11:30 AM and 12:30-4:00 PM\n\n[V 2026-12-17] https://saginawcountymi.gov/departments/commission-on-aging/senior-services/ and https://region7aaa.org/wp-content/uploads/2025/04/RVII-Brochure_V6_April2025_WebVersion.pdf"
+          },
+          {
+            "title": "Disability Rights Michigan (DRM)",
+            "text": "DRM is Michigan's federally mandated protection and advocacy organization for people with disabilities. Services are free and confidential.\n\n- Intake \u2014 call 1-800-288-5923 (or 517-487-1755) during advocate intake hours, or complete the online Request Help form at [drmich.org](https://www.drmich.org/contact/)\n\n- Advocate intake hours \u2014 Monday, Tuesday and Thursday 9:00 AM-4:00 PM; Friday 9:00 AM-12:00 PM; no intake on Wednesday; closed for lunch daily 1:00-2:00 PM \u2014 no walk-ins, so call first; the online form accepts submissions only outside intake hours (weekday evenings from 5:00 PM to 8:30 AM the next morning, with none from Friday evening through the weekend)\n\n- What you get \u2014 an Information & Referral advocate gives information, brief advice, and self-advocacy assistance; direct representation happens only when your issue falls within DRM's current focus areas, and most callers do not need (or get) an attorney\n\n[V 2026-12-17] https://www.drmich.org/contact/ and https://www.drmich.org/faq/"
+          },
+          {
+            "title": "Elder Law of Michigan \u2014 know the dead number",
+            "text": "Elder Law of Michigan used to run the Legal Hotline for Michigan Seniors at 1-800-347-5297. That hotline was discontinued effective June 24, 2019 and the number no longer provides legal help.\n\n- Where seniors get phone help now \u2014 Michigan residents age 60 and older who need free legal help by phone are referred to the Counsel & Advocacy Law Line at 1-888-783-8190\n\n- What ELM still does \u2014 benefits counseling and other non-legal help for older adults at 1-866-400-9164\n\n\u26a0 Older resource guides and county pages still print the discontinued 1-800-347-5297 number \u2014 do not call it expecting legal help.\n\n[V 2026-12-17] https://www.elderlawofmi.org/legal-resources"
+          }
+        ],
+        "examples": [
+          {
+            "title": "Senior with a consumer problem",
+            "text": "A 68-year-old in Saginaw facing a debt-collection call gets free attorney advice from CALL at 1-888-783-8190 (Mon/Tue/Thu 9-5, Wed 9-6, Fri 9-1) \u2014 the discontinued senior hotline number is not the way."
+          },
+          {
+            "title": "Benefits denial after a disability discrimination issue",
+            "text": "Call DRM at 1-800-288-5923 on a Monday, Tuesday, Thursday (9-4) or Friday morning (9-12). Calling on Wednesday, during the 1-2 PM lunch closure, or after hours only reaches voicemail \u2014 use the online form outside intake hours instead."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": "Dialing numbers from old guides",
+            "text": "\u26a0 The Legal Hotline for Michigan Seniors (1-800-347-5297) died in June 2019, and saginawbar.org is a parked website. Verify a number against the operator's own site before you rely on a printed list."
+          },
+          {
+            "title": "Walking in to a hotline",
+            "text": "\u26a0 CALL has no Saginaw walk-in office, and DRM accepts no walk-ins at all. These are phone and online-application services \u2014 call during intake hours or apply online."
+          }
+        ],
+        "exercises": [
+          {
+            "title": "Map the problem to the line",
+            "text": "For each of \u2014 public benefits, disability rights, a senior's consumer dispute, and a question about clinic eligibility \u2014 name the organization and its current phone number from this level."
+          },
+          {
+            "title": "Rehearse the screening",
+            "text": "Before calling CALL or LSEM, write one paragraph summarizing your problem, key dates, and income \u2014 both services screen for eligibility and will ask for these facts."
+          }
+        ]
+      },
+      "advanced": {
+        "label": "Advanced \ud83d\ude80",
+        "tagline": "When free aid cannot take your case: paid referral routes, fee waivers that make them free, and representing yourself at the Saginaw County courts. Verified against official pages on 2026-12-17.",
+        "goals": [
+          "Use lawyer referral services without paying when a waiver applies",
+          "Find the Saginaw County court divisions and their current phone numbers",
+          "Get the free state-approved court forms instead of paying a form preparer",
+          "Avoid dead numbers and dead websites still circulating in printed lists"
+        ],
+        "concepts": [
+          {
+            "title": "State Bar of Michigan Lawyer Referral Service",
+            "text": "The State Bar's Lawyer Referral Service matches you with a participating lawyer.\n\n- Call \u2014 800-968-0738, Monday-Friday 8:30 AM-4:45 PM, or use the online referral request at [lrs.michbar.org](https://lrs.michbar.org/LRS-Info/Lawyer-Referral-Service/)\n\n- Cost \u2014 a $25 administrative fee for a referral, which entitles you to an initial consultation of up to 25 minutes free of charge; any fees beyond the consultation are negotiated with the attorney\n\n- **Fee waiver** \u2014 the $25 administrative fee is waived for tenants with urgent housing problems, Social Security claimants, workers' compensation claimants, and personal injury plaintiffs\n\n- Attorney screening \u2014 all participating attorneys are active and in good standing with the State Bar, have no pending disciplinary proceedings, and maintain malpractice insurance\n\n[V 2026-12-17] https://lrs.michbar.org/LRS-Info/Lawyer-Referral-Service and https://www.michbar.org/LRS"
+          },
+          {
+            "title": "Saginaw County Bar Association referral",
+            "text": "If you can afford a lawyer, the county bar association is the local referral route.\n\n- Phone \u2014 (989) 790-5285, as listed in the State Bar of Michigan's directory of recognized bar associations. Contact listings for this organization conflict, so confirm the number by phone before relying on it.\n\n- Fields of Practice pamphlet \u2014 the 70th District Court Civil Division keeps a 'Fields of Practice' pamphlet so you can pick an attorney by the kind of case you have; the county's landlord-tenant information page describes this route\n\n\u26a0 The bar association's old website, saginawbar.org, is a parked page \u2014 use the phone or the court pamphlet instead.\n\n[V 2026-12-17] https://www.michbar.org/resources/localspecialbar and https://www.saginawcountymi.gov/courts-public-safety/courts/70th-district-court/civil-division/summary-proceedings/landlord-tenant-rights-and-information/"
+          },
+          {
+            "title": "Representing yourself at the Saginaw County courts",
+            "text": "Free state-approved forms and the direct court contacts you need when you file on your own.\n\n- Free forms \u2014 the State Court Administrative Office publishes free, state-approved standardized court forms, and Saginaw County maintains a fill-in-and-print court forms page for small claims, landlord-tenant and general civil cases\n\n- 70th District Court, Civil Division \u2014 Governmental Center, 3rd Floor, 111 S Michigan, Saginaw MI 48602; Civil Division (989) 790-5380; hours Monday-Friday 8:00 AM-5:00 PM; divisions do not accept filings or payments after 4:45 PM\n\n- Probate Court \u2014 111 S Michigan Ave; (989) 790-5279; handles estates, trusts, guardianships and conservatorships\n\n- Friend of the Court \u2014 (989) 790-5300; enforces custody, parenting time and child support orders; offers mediation\n\n[V 2026-12-17] https://saginawcountymi.gov/courts-public-safety/courts/general-information/court-forms/ ; https://www.saginawcountymi.gov/courts-public-safety/courts/70th-district-court/ ; https://www.saginawcountymi.gov/courts-public-safety/courts/probate-court/ ; https://www.saginawcountymi.gov/courts-public-safety/courts/friend-of-the-court/"
+          }
+        ],
+        "examples": [
+          {
+            "title": "The waiver that makes a referral free",
+            "text": "A tenant facing an emergency eviction who cannot find free representation calls the State Bar Lawyer Referral Service at 800-968-0738 \u2014 as a tenant with an urgent housing problem, the $25 fee is waived and the up-to-25-minute consultation is free."
+          },
+          {
+            "title": "Small claims on your own",
+            "text": "Download the small-claims form from the county court-forms page or pick it up via the 70th District Court Civil Division ((989) 790-5380), file in person before 4:45 PM, and use the courthouse Self-Help Center for form help \u2014 no lawyer required."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": "Paying a non-lawyer for forms",
+            "text": "\u26a0 The State Bar warns against non-lawyers who sell assistance with legal documents or standardized forms \u2014 the SCAO's state-approved forms are free online, and the county court-forms page fills the same need."
+          },
+          {
+            "title": "Filings cut off before close of business",
+            "text": "\u26a0 Saginaw County court divisions do not accept filings or payments after 4:45 PM even though building hours run to 5:00 \u2014 arriving at 4:50 means waiting for the next business day."
+          }
+        ],
+        "exercises": [
+          {
+            "title": "Waiver drill",
+            "text": "List the four categories whose State Bar referral fee is waived, then check whether your own situation fits one of them."
+          },
+          {
+            "title": "Number audit",
+            "text": "Open a printed community resource list from Saginaw and check two of its legal numbers against this module \u2014 which ones are dead or changed?"
+          }
+        ]
+      }
+    },
+    "glossary": [
+      {
+        "term": "LSEM",
+        "definition": "Legal Services of Eastern Michigan \u2014 the free civil legal aid law firm whose Saginaw office serves Saginaw and nine surrounding counties; intake 1-800-322-4512."
+      },
+      {
+        "term": "CALL",
+        "definition": "Counsel & Advocacy Law Line \u2014 Lakeshore Legal Aid's attorney-staffed statewide hotline (1-888-783-8190) giving free advice, brief service and referrals to low-income people and seniors."
+      },
+      {
+        "term": "Legal Navigator",
+        "definition": "Trained staff at a self-help center who provide legal information and form help \u2014 but never legal advice or representation."
+      },
+      {
+        "term": "Guide to Legal Help",
+        "definition": "Michigan Legal Help's interactive tool that matches your problem, county and income to the legal aid organization serving you."
+      },
+      {
+        "term": "brief service",
+        "definition": "Limited help short of full representation \u2014 for example advice, a letter, or a call to a third party on your behalf."
+      },
+      {
+        "term": "Lawyer Referral Service",
+        "definition": "The State Bar of Michigan's paid matching service (800-968-0738): a $25 fee for a referral plus a free up-to-25-minute consultation, waived for four categories of callers."
+      },
+      {
+        "term": "fee waiver",
+        "definition": "A rule that removes a cost for qualifying callers \u2014 here, the State Bar referral fee waiver for urgent-housing tenants, Social Security, workers' comp, and personal injury."
+      },
+      {
+        "term": "MiFILE",
+        "definition": "Michigan's electronic court filing system \u2014 not offered at the Saginaw courthouse Self-Help Center, which requires in-person filing."
+      },
+      {
+        "term": "PPO",
+        "definition": "Personal Protection Order \u2014 a court order the Self-Help Center can help you complete forms for."
+      },
+      {
+        "term": "SCAO",
+        "definition": "State Court Administrative Office \u2014 publishes Michigan's free, state-approved standardized court forms."
+      }
+    ],
+    "quiz": {
+      "beginner": [
+        {
+          "q": "Which organization provides free civil legal representation to low-income people from its Saginaw office?",
+          "question": "Which organization provides free civil legal representation to low-income people from its Saginaw office?",
+          "type": "multiple-choice",
+          "options": [
+            "Legal Services of South Central Michigan",
+            "Counsel & Advocacy Law Line",
+            "Legal Services of Eastern Michigan (LSEM)",
+            "Lakeshore Legal Aid"
+          ],
+          "answer": 2,
+          "correct": 2,
+          "explain": "LSEM's Saginaw office provides free representation in civil matters to low-income people; LSSCM serves south-central counties and Lakeshore/CALL run the statewide hotline, not the Saginaw law firm.",
+          "explanation": "LSEM's Saginaw office provides free representation in civil matters to low-income people; LSSCM serves south-central counties and Lakeshore/CALL run the statewide hotline, not the Saginaw law firm."
+        },
+        {
+          "q": "What is LSEM's toll-free intake number?",
+          "question": "What is LSEM's toll-free intake number?",
+          "type": "multiple-choice",
+          "options": [
+            "1-888-783-8190",
+            "1-800-858-1637",
+            "1-800-322-4521",
+            "1-800-322-4512"
+          ],
+          "answer": 3,
+          "correct": 3,
+          "explain": "LSEM's own contact page lists 1-800-322-4512, Monday-Friday 9 AM-5 PM. The 4521 variant appeared on one Michigan Legal Help listing and is not the operator's published number.",
+          "explanation": "LSEM's own contact page lists 1-800-322-4512, Monday-Friday 9 AM-5 PM. The 4521 variant appeared on one Michigan Legal Help listing and is not the operator's published number."
+        },
+        {
+          "q": "Which counties does LSEM's SAGINAW office serve?",
+          "question": "Which counties does LSEM's SAGINAW office serve?",
+          "type": "multiple-choice",
+          "options": [
+            "Macomb, Oakland, St. Clair and Wayne",
+            "Allegan, Berrien, Cass and Kalamazoo",
+            "Saginaw, Bay, Arenac, Clare, Gladwin, Gratiot, Isabella, Midland, Sanilac and Tuscola",
+            "Barry, Branch, Calhoun, Eaton, Ingham and Washtenaw"
+          ],
+          "answer": 2,
+          "correct": 2,
+          "explain": "LSEM's contact page lists exactly those ten counties for the Saginaw office. The Barry/Branch list is LSSCM's, the Macomb/Oakland list is Lakeshore's, and the southwest list is Legal Aid of Western Michigan territory.",
+          "explanation": "LSEM's contact page lists exactly those ten counties for the Saginaw office. The Barry/Branch list is LSSCM's, the Macomb/Oakland list is Lakeshore's, and the southwest list is Legal Aid of Western Michigan territory."
+        },
+        {
+          "q": "On which days can you walk in to LSEM's Saginaw office?",
+          "question": "On which days can you walk in to LSEM's Saginaw office?",
+          "type": "multiple-choice",
+          "options": [
+            "Fridays only",
+            "Monday through Friday all day",
+            "Weekends by appointment",
+            "Monday, Tuesday and Wednesday, plus Thursday mornings"
+          ],
+          "answer": 3,
+          "correct": 3,
+          "explain": "Walk-ins run Monday-Wednesday 9:30 AM-12:30 PM and 1:30-3:30 PM, Thursday 9:30 AM-12:30 PM; Friday is closed to walk-ins with virtual assistance available.",
+          "explanation": "Walk-ins run Monday-Wednesday 9:30 AM-12:30 PM and 1:30-3:30 PM, Thursday 9:30 AM-12:30 PM; Friday is closed to walk-ins with virtual assistance available."
+        },
+        {
+          "q": "Where is the Saginaw Court Legal Self-Help Center located?",
+          "question": "Where is the Saginaw Court Legal Self-Help Center located?",
+          "type": "multiple-choice",
+          "options": [
+            "The Saginaw County Governmental Center 3rd Floor",
+            "Hoyt Library, 505 Janes Ave",
+            "Lower Level of the Saginaw County Courthouse, 111 S Michigan Ave",
+            "301 E Genesee Ave, 5th Floor"
+          ],
+          "answer": 2,
+          "correct": 2,
+          "explain": "The county page places the Self-Help Center on the courthouse's Lower Level. Hoyt Library hosts the second, separate center; 301 E Genesee is LSEM; the 3rd Floor Governmental Center is the 70th District Court.",
+          "explanation": "The county page places the Self-Help Center on the courthouse's Lower Level. Hoyt Library hosts the second, separate center; 301 E Genesee is LSEM; the 3rd Floor Governmental Center is the 70th District Court."
+        },
+        {
+          "q": "What do Self-Help Center staff and Legal Navigators provide?",
+          "question": "What do Self-Help Center staff and Legal Navigators provide?",
+          "type": "multiple-choice",
+          "options": [
+            "Full legal representation at no cost",
+            "Legal advice only for felony cases",
+            "Legal information, form help, and referrals \u2014 but not legal advice",
+            "Legal advice if you pay a small fee"
+          ],
+          "answer": 2,
+          "correct": 2,
+          "explain": "Both the courthouse center and the Hoyt Library center state plainly: navigators give legal information, not legal advice, and cannot represent you.",
+          "explanation": "Both the courthouse center and the Hoyt Library center state plainly: navigators give legal information, not legal advice, and cannot represent you."
+        },
+        {
+          "q": "Using the courthouse Self-Help Center costs \u2014",
+          "question": "Using the courthouse Self-Help Center costs \u2014",
+          "type": "multiple-choice",
+          "options": [
+            "15 cents per page for everything",
+            "Nothing; even copies needed in your court proceedings are free",
+            "$5 per visit",
+            "A $25 administrative fee"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "The county page says services are free of charge including copies needed in court proceedings. The 15-cent fee belongs to the Hoyt Library center's PRINTING only.",
+          "explanation": "The county page says services are free of charge including copies needed in court proceedings. The 15-cent fee belongs to the Hoyt Library center's PRINTING only."
+        },
+        {
+          "q": "At the Hoyt Library self-help center, what is the only charge?",
+          "question": "At the Hoyt Library self-help center, what is the only charge?",
+          "type": "multiple-choice",
+          "options": [
+            "Nothing at all, including printing",
+            "A 15-cent-per-page printing fee; the legal resources themselves are free",
+            "A $25 referral fee",
+            "A $10 daily research pass"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "The library's page states use of the legal resources is free, with a 15 cents per page printing fee at the Westlaw/MLH stations.",
+          "explanation": "The library's page states use of the legal resources is free, with a 15 cents per page printing fee at the Westlaw/MLH stations."
+        },
+        {
+          "q": "Michigan 2-1-1 is best described as \u2014",
+          "question": "Michigan 2-1-1 is best described as \u2014",
+          "type": "multiple-choice",
+          "options": [
+            "A free legal advice hotline staffed by attorneys",
+            "A free 24/7 referral line for food, housing, utilities and community services",
+            "A state emergency cash program",
+            "A court e-filing system"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "Michigan 211 (dial 211 or 844-875-9211, or text your zip code to 898211) is a referral service open 24/7/365 in 180+ languages \u2014 it connects you to programs, it does not give legal advice.",
+          "explanation": "Michigan 211 (dial 211 or 844-875-9211, or text your zip code to 898211) is a referral service open 24/7/365 in 180+ languages \u2014 it connects you to programs, it does not give legal advice."
+        },
+        {
+          "q": "The fastest way to learn which legal aid organization serves your problem and county is \u2014",
+          "question": "The fastest way to learn which legal aid organization serves your problem and county is \u2014",
+          "type": "multiple-choice",
+          "options": [
+            "Emailing Disability Rights Michigan",
+            "Calling the Probate Court",
+            "The Guide to Legal Help tool on Michigan Legal Help",
+            "Walking into the Friend of the Court"
+          ],
+          "answer": 2,
+          "correct": 2,
+          "explain": "The Guide to Legal Help asks about your problem, county and income and matches you to the right legal aid organization. The courts and DRM serve specific functions, not general matching.",
+          "explanation": "The Guide to Legal Help asks about your problem, county and income and matches you to the right legal aid organization. The courts and DRM serve specific functions, not general matching."
+        }
+      ],
+      "intermediate": [
+        {
+          "q": "CALL \u2014 the Counsel & Advocacy Law Line \u2014 serves which groups?",
+          "question": "CALL \u2014 the Counsel & Advocacy Law Line \u2014 serves which groups?",
+          "type": "multiple-choice",
+          "options": [
+            "Only tenants facing eviction",
+            "Only seniors, regardless of income",
+            "Anyone who can pay a $25 fee",
+            "People with low income and seniors (60+)"
+          ],
+          "answer": 3,
+          "correct": 3,
+          "explain": "CALL's listing states people with low income and seniors qualify for help; ineligible callers are offered private-bar and social-service referrals instead.",
+          "explanation": "CALL's listing states people with low income and seniors qualify for help; ineligible callers are offered private-bar and social-service referrals instead."
+        },
+        {
+          "q": "What is CALL's hotline number?",
+          "question": "What is CALL's hotline number?",
+          "type": "multiple-choice",
+          "options": [
+            "1-800-322-4512",
+            "989-790-5380",
+            "1-800-347-5297",
+            "1-888-783-8190"
+          ],
+          "answer": 3,
+          "correct": 3,
+          "explain": "CALL is 1-888-783-8190 \u2014 confirmed on both Lakeshore's own find-legal-help page and Michigan Legal Help. 1-800-347-5297 is the discontinued senior hotline.",
+          "explanation": "CALL is 1-888-783-8190 \u2014 confirmed on both Lakeshore's own find-legal-help page and Michigan Legal Help. 1-800-347-5297 is the discontinued senior hotline."
+        },
+        {
+          "q": "How do you reach CALL from Saginaw County?",
+          "question": "How do you reach CALL from Saginaw County?",
+          "type": "multiple-choice",
+          "options": [
+            "By phone or the online application \u2014 Lakeshore has no walk-in office in Saginaw County",
+            "Only by mailing a paper application",
+            "Only through a court referral",
+            "Only by walking into its Saginaw downtown office"
+          ],
+          "answer": 0,
+          "correct": 0,
+          "explain": "Lakeshore Legal Aid's offices are in southeast Michigan; people in Saginaw use the hotline or the online application.",
+          "explanation": "Lakeshore Legal Aid's offices are in southeast Michigan; people in Saginaw use the hotline or the online application."
+        },
+        {
+          "q": "CALL's hotline hours are \u2014",
+          "question": "CALL's hotline hours are \u2014",
+          "type": "multiple-choice",
+          "options": [
+            "Mon, Tue and Thu 9 AM-5 PM; Wed 9 AM-6 PM; Fri 9 AM-1 PM",
+            "24 hours a day, 7 days a week",
+            "Mon-Thu 9 AM-3 PM only",
+            "Mon-Fri 8:30 AM-4:45 PM"
+          ],
+          "answer": 0,
+          "correct": 0,
+          "explain": "The Lakeshore and Michigan Legal Help listings agree on Mon/Tue/Thu 9-5, Wed 9-6, Fri 9-1. The 24/7 line is 211; 8:30-4:45 is the State Bar referral service.",
+          "explanation": "The Lakeshore and Michigan Legal Help listings agree on Mon/Tue/Thu 9-5, Wed 9-6, Fri 9-1. The 24/7 line is 211; 8:30-4:45 is the State Bar referral service."
+        },
+        {
+          "q": "What does CALL do besides screening for legal aid programs?",
+          "question": "What does CALL do besides screening for legal aid programs?",
+          "type": "multiple-choice",
+          "options": [
+            "It sells discounted legal forms",
+            "It represents clients in full jury trials",
+            "Attorneys give free legal information, advice, brief service, and referrals",
+            "It provides cash grants for filing fees"
+          ],
+          "answer": 2,
+          "correct": 2,
+          "explain": "CALL attorneys resolve consumer, education, employment, health and housing disputes, protect public benefits, and guide self-represented litigants \u2014 advice and brief service, not full representation.",
+          "explanation": "CALL attorneys resolve consumer, education, employment, health and housing disputes, protect public benefits, and guide self-represented litigants \u2014 advice and brief service, not full representation."
+        },
+        {
+          "q": "What does the Region VII Area Agency on Aging offer Saginaw residents?",
+          "question": "What does the Region VII Area Agency on Aging offer Saginaw residents?",
+          "type": "multiple-choice",
+          "options": [
+            "A $25 lawyer-matching service",
+            "Free legal consultation and referral clinics, booked by appointment",
+            "Walk-in legal advice every afternoon",
+            "Free representation in criminal cases"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "The Saginaw County Commission on Aging lists free legal services provided by Region VII; call 1-800-858-1637 or 989-893-4506 for an appointment with an Information & Assistance specialist.",
+          "explanation": "The Saginaw County Commission on Aging lists free legal services provided by Region VII; call 1-800-858-1637 or 989-893-4506 for an appointment with an Information & Assistance specialist."
+        },
+        {
+          "q": "What age or income requirement does Region VII publish for its legal clinics?",
+          "question": "What age or income requirement does Region VII publish for its legal clinics?",
+          "type": "multiple-choice",
+          "options": [
+            "You must be 60 or older and under 125% of the poverty level",
+            "You must be a Medicaid recipient",
+            "None \u2014 no requirement is published, so ask about eligibility when you call",
+            "You must be 62 or older"
+          ],
+          "answer": 2,
+          "correct": 2,
+          "explain": "Neither the county page nor Region VII's brochure states an age or income condition for the legal clinics \u2014 the 60+ condition appears elsewhere in their programs, so confirm by phone.",
+          "explanation": "Neither the county page nor Region VII's brochure states an age or income condition for the legal clinics \u2014 the 60+ condition appears elsewhere in their programs, so confirm by phone."
+        },
+        {
+          "q": "Disability Rights Michigan's advocate intake hours are \u2014",
+          "question": "Disability Rights Michigan's advocate intake hours are \u2014",
+          "type": "multiple-choice",
+          "options": [
+            "Weekends 10 AM-2 PM",
+            "Mon, Tue and Thu 9 AM-4 PM; Fri 9 AM-12 PM; no intake Wednesday, with a daily 1-2 PM lunch closure",
+            "Monday-Friday 9 AM-4 PM with no exceptions",
+            "Monday-Friday 9 AM-5 PM"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "DRM's contact and process pages both give Mon/Tue/Thu 9-4, Fri 9-12, no intake Wednesday, closed for lunch 1-2 PM daily, and no walk-ins.",
+          "explanation": "DRM's contact and process pages both give Mon/Tue/Thu 9-4, Fri 9-12, no intake Wednesday, closed for lunch 1-2 PM daily, and no walk-ins."
+        },
+        {
+          "q": "What does DRM typically provide to a caller?",
+          "question": "What does DRM typically provide to a caller?",
+          "type": "multiple-choice",
+          "options": [
+            "Cash settlements",
+            "Information, brief advice, and self-advocacy assistance from an I&R advocate",
+            "Free court filing waivers",
+            "Automatic attorney representation for every caller"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "DRM states most callers do not get (or need) an attorney; direct representation happens only within DRM's current focus areas.",
+          "explanation": "DRM states most callers do not get (or need) an attorney; direct representation happens only within DRM's current focus areas."
+        },
+        {
+          "q": "What happened to the Legal Hotline for Michigan Seniors at 1-800-347-5297?",
+          "question": "What happened to the Legal Hotline for Michigan Seniors at 1-800-347-5297?",
+          "type": "multiple-choice",
+          "options": [
+            "It merged with LSEM's Flint office",
+            "It was discontinued effective June 24, 2019; seniors are referred to CALL at 1-888-783-8190",
+            "It now charges $25 per call",
+            "It still runs Monday-Thursday 9 AM-3 PM"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "Elder Law of Michigan's own site says the hotline was discontinued June 24, 2019; older county and AARP guides still print the dead number.",
+          "explanation": "Elder Law of Michigan's own site says the hotline was discontinued June 24, 2019; older county and AARP guides still print the dead number."
+        }
+      ],
+      "advanced": [
+        {
+          "q": "The State Bar of Michigan Lawyer Referral Service's $25 administrative fee is waived for \u2014",
+          "question": "The State Bar of Michigan Lawyer Referral Service's $25 administrative fee is waived for \u2014",
+          "type": "multiple-choice",
+          "options": [
+            "All veterans with a DD-214",
+            "Anyone below 125% of the poverty level",
+            "All seniors 60 and over",
+            "Urgent-housing tenants, Social Security claimants, workers' comp claimants, and personal injury plaintiffs"
+          ],
+          "answer": 3,
+          "correct": 3,
+          "explain": "The State Bar's referral page lists exactly those four waiver categories. The income-based and age-based versions are eligibility rules of other programs, not this waiver.",
+          "explanation": "The State Bar's referral page lists exactly those four waiver categories. The income-based and age-based versions are eligibility rules of other programs, not this waiver."
+        },
+        {
+          "q": "What does the $25 State Bar referral fee buy?",
+          "question": "What does the $25 State Bar referral fee buy?",
+          "type": "multiple-choice",
+          "options": [
+            "A referral to a lawyer plus an initial consultation of up to 25 minutes free of charge",
+            "Free filing of your court forms",
+            "A full case representation",
+            "Unlimited phone advice for a year"
+          ],
+          "answer": 0,
+          "correct": 0,
+          "explain": "The referral entitles you to a 25-minute initial consultation; any further services are negotiated with the attorney.",
+          "explanation": "The referral entitles you to a 25-minute initial consultation; any further services are negotiated with the attorney."
+        },
+        {
+          "q": "State Bar Lawyer Referral Service phone hours are \u2014",
+          "question": "State Bar Lawyer Referral Service phone hours are \u2014",
+          "type": "multiple-choice",
+          "options": [
+            "Monday-Friday 9 AM-5 PM at 800-322-4512",
+            "Monday-Friday 8:30 AM-4:45 PM at 800-968-0738",
+            "Monday-Friday 8 AM-5 PM at 989-790-5285",
+            "24/7 at 844-875-9211"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "Two State Bar pages give 8:30-4:45 at 800-968-0738; the page showing 5:00 PM still carries stale 2018 holiday notices. 844-875-9211 is 211.",
+          "explanation": "Two State Bar pages give 8:30-4:45 at 800-968-0738; the page showing 5:00 PM still carries stale 2018 holiday notices. 844-875-9211 is 211."
+        },
+        {
+          "q": "Which phone number is listed for the Saginaw County Bar Association in the State Bar's directory of recognized bar associations?",
+          "question": "Which phone number is listed for the Saginaw County Bar Association in the State Bar's directory of recognized bar associations?",
+          "type": "multiple-choice",
+          "options": [
+            "(989) 790-5285",
+            "(989) 790-8488",
+            "(989) 790-5300",
+            "(989) 790-5380"
+          ],
+          "answer": 0,
+          "correct": 0,
+          "explain": "The State Bar directory lists 790-5285; the county legal-resources page shows 790-8488 \u2014 the listings conflict, so confirm by phone before relying on either. 5380 is the 70th District Civil Division; 5300 is the Friend of the Court.",
+          "explanation": "The State Bar directory lists 790-5285; the county legal-resources page shows 790-8488 \u2014 the listings conflict, so confirm by phone before relying on either. 5380 is the 70th District Civil Division; 5300 is the Friend of the Court."
+        },
+        {
+          "q": "What replaced the Saginaw County Bar Association's dead website for finding an attorney by case type?",
+          "question": "What replaced the Saginaw County Bar Association's dead website for finding an attorney by case type?",
+          "type": "multiple-choice",
+          "options": [
+            "The 'Fields of Practice' pamphlet from the 70th District Court Civil Division",
+            "MiFILE's lawyer search",
+            "The Probate Court's estate portal",
+            "The Friend of the Court's attorney roster"
+          ],
+          "answer": 0,
+          "correct": 0,
+          "explain": "The county's landlord-tenant page describes the Fields of Practice pamphlet available from the court's Civil Division; saginawbar.org itself is a parked page.",
+          "explanation": "The county's landlord-tenant page describes the Fields of Practice pamphlet available from the court's Civil Division; saginawbar.org itself is a parked page."
+        },
+        {
+          "q": "Which Saginaw County court division handles estates, trusts, guardianships and conservatorships?",
+          "question": "Which Saginaw County court division handles estates, trusts, guardianships and conservatorships?",
+          "type": "multiple-choice",
+          "options": [
+            "The Probate Court, at (989) 790-5279",
+            "The Friend of the Court, at (989) 790-5300",
+            "The 70th District Court Civil Division",
+            "The Self-Help Center"
+          ],
+          "answer": 0,
+          "correct": 0,
+          "explain": "The county Probate Court page lists (989) 790-5279 and those case types. The Friend of the Court enforces custody, parenting time and child support orders.",
+          "explanation": "The county Probate Court page lists (989) 790-5279 and those case types. The Friend of the Court enforces custody, parenting time and child support orders."
+        },
+        {
+          "q": "Saginaw County court divisions stop accepting filings and payments at what time?",
+          "question": "Saginaw County court divisions stop accepting filings and payments at what time?",
+          "type": "multiple-choice",
+          "options": [
+            "4:45 PM, even though building hours run to 5:00 PM",
+            "4:30 PM",
+            "5:00 PM exactly",
+            "Noon for all civil filings"
+          ],
+          "answer": 0,
+          "correct": 0,
+          "explain": "The 70th District Court page states divisions do not accept filings or payments after 4:45 PM during 8:00 AM-5:00 PM hours.",
+          "explanation": "The 70th District Court page states divisions do not accept filings or payments after 4:45 PM during 8:00 AM-5:00 PM hours."
+        },
+        {
+          "q": "Where do you get the free, state-approved standardized court forms?",
+          "question": "Where do you get the free, state-approved standardized court forms?",
+          "type": "multiple-choice",
+          "options": [
+            "From the Self-Help Center for a per-form fee",
+            "The SCAO forms online and Saginaw County's fill-in-and-print court forms page",
+            "Only from a private form preparer",
+            "The bar association's pamphlet"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "The State Court Administrative Office publishes free state-approved forms, and Saginaw County maintains a court-forms page covering small claims, landlord-tenant and general civil. Paying a non-lawyer form preparer is specifically warned against.",
+          "explanation": "The State Court Administrative Office publishes free state-approved forms, and Saginaw County maintains a court-forms page covering small claims, landlord-tenant and general civil. Paying a non-lawyer form preparer is specifically warned against."
+        },
+        {
+          "q": "Who keeps the Friend of the Court's enforcement focus?",
+          "question": "Who keeps the Friend of the Court's enforcement focus?",
+          "type": "multiple-choice",
+          "options": [
+            "Probate estate administration",
+            "Traffic infractions",
+            "Criminal sentencing recommendations",
+            "Custody, parenting time and child support orders, with mediation offered"
+          ],
+          "answer": 3,
+          "correct": 3,
+          "explain": "The county Friend of the Court page lists enforcement of custody, parenting time and child support orders plus mediation services.",
+          "explanation": "The county Friend of the Court page lists enforcement of custody, parenting time and child support orders plus mediation services."
+        },
+        {
+          "q": "Which of these printed-list numbers is dead and should not be called for legal help?",
+          "question": "Which of these printed-list numbers is dead and should not be called for legal help?",
+          "type": "multiple-choice",
+          "options": [
+            "1-888-783-8190 (CALL)",
+            "1-800-858-1637 (Region VII AAA)",
+            "1-800-347-5297 (the old Legal Hotline for Michigan Seniors)",
+            "1-800-322-4512 (LSEM)"
+          ],
+          "answer": 2,
+          "correct": 2,
+          "explain": "Elder Law of Michigan discontinued the senior hotline June 24, 2019; the other three are live, verified numbers for CALL, LSEM and Region VII.",
+          "explanation": "Elder Law of Michigan discontinued the senior hotline June 24, 2019; the other three are live, verified numbers for CALL, LSEM and Region VII."
+        }
+      ]
+    }
+  }
+}

@@ -269,6 +269,17 @@
         "Timelines",
         "Five Habits"
       ]
+    },
+    {
+      "id": "legal-aid-saginaw",
+      "name": "Free Legal Aid \u2014 Saginaw MI",
+      "icon": "\u2696\ufe0f",
+      "description": "Verified free legal help for Saginaw & surrounding counties \u2014 LSEM, self-help centers, hotlines, referral waivers, court contacts. Official pages read 2026-12-17.",
+      "subtopics": [
+        "Start Here \u2014 Free Doorways",
+        "Advice Lines & Specialty Help",
+        "When Free Aid Can't Take It"
+      ]
     }
   ]
 }
