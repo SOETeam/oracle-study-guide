@@ -2,7 +2,7 @@
   "topic": {
     "id": "funding-mi",
     "title": "Michigan Funding & Resources",
-    "description": "Verified Michigan funding and support programs \u2014 women\u2019s grants, trans funds, LGBT+ referral, small-business help, and family emergency aid \u2014 with deadlines, fees, exclusions, and current application status read from official pages on 2026-10-03.",
+    "description": "Verified Michigan funding and support programs \u2014 women\u2019s grants, trans funds, LGBT+ referral, small-business help, and family emergency aid \u2014 with deadlines, fees, exclusions, and current application status read from official pages on 2026-10-03. This guide is general information only, not legal advice; confirm details with the official source before you rely on them.",
     "icon": "\ud83d\udcb2",
     "focus": "17 verified resources \u00b7 official pages read 2026-10-03",
     "keyTerms": [
@@ -110,6 +110,7 @@
     "quiz": {
       "beginner": [
         {
+          "q": "Which women's funding program explicitly excludes businesses in the adult entertainment industry?",
           "question": "Which women's funding program explicitly excludes businesses in the adult entertainment industry?",
           "type": "multiple-choice",
           "options": [
@@ -118,10 +119,13 @@
             "Michigan's Next Big Idea Pitch Competition",
             "MEDC Match on Main"
           ],
+          "answer": 1,
           "correct": 1,
+          "explain": "The official WomanUp & Pitch page states that businesses in the cannabis, weapons, or adult entertainment industries are not eligible; the Amber Grant rules carry no such industry exclusion.",
           "explanation": "The official WomanUp & Pitch page states that businesses in the cannabis, weapons, or adult entertainment industries are not eligible; the Amber Grant rules carry no such industry exclusion."
         },
         {
+          "q": "Which fund covers legal-document costs such as name and gender-marker updates?",
           "question": "Which fund covers legal-document costs such as name and gender-marker updates?",
           "type": "multiple-choice",
           "options": [
@@ -130,10 +134,13 @@
             "Trans Lifeline Microgrants",
             "Michigan SBDC"
           ],
+          "answer": 2,
           "correct": 2,
+          "explain": "Trans Lifeline Microgrants pay toward legal and document-update fees, cost nothing to apply, and require no receipts or proof of use; the HRT Access Fund covers hormone care, THAW covers energy bills, and the SBDC is consulting only.",
           "explanation": "Trans Lifeline Microgrants pay toward legal and document-update fees, cost nothing to apply, and require no receipts or proof of use; the HRT Access Fund covers hormone care, THAW covers energy bills, and the SBDC is consulting only."
         },
         {
+          "q": "How do you request the Amber Grant fee waiver?",
           "question": "How do you request the Amber Grant fee waiver?",
           "type": "multiple-choice",
           "options": [
@@ -142,10 +149,13 @@
             "Email help@ambergrantsforwomen.com after the deadline",
             "No waiver exists \u2014 the $15 fee is absolute"
           ],
+          "answer": 0,
           "correct": 0,
+          "explain": "The rules say that if the $15 fee creates a financial hardship, a fee waiver application may be requested, prior to applying, by emailing info@ambergrantsforwomen.com.",
           "explanation": "The rules say that if the $15 fee creates a financial hardship, a fee waiver application may be requested, prior to applying, by emailing info@ambergrantsforwomen.com."
         },
         {
+          "q": "What does MDHHS State Emergency Relief (SER) cover?",
           "question": "What does MDHHS State Emergency Relief (SER) cover?",
           "type": "multiple-choice",
           "options": [
@@ -154,10 +164,13 @@
             "Heat and utilities, home repairs, relocation assistance, home ownership services, and burial",
             "Small business payroll and commercial rent"
           ],
+          "answer": 2,
           "correct": 2,
+          "explain": "SER provides immediate help for heat and utilities, home repairs, relocation assistance, home ownership services, and burial for households facing extreme hardship or an emergency threatening health and safety.",
           "explanation": "SER provides immediate help for heat and utilities, home repairs, relocation assistance, home ownership services, and burial for households facing extreme hardship or an emergency threatening health and safety."
         },
         {
+          "q": "What does the Michigan Energy Assistance Program (MEAP) pay?",
           "question": "What does the Michigan Energy Assistance Program (MEAP) pay?",
           "type": "multiple-choice",
           "options": [
@@ -166,10 +179,13 @@
             "Car insurance premiums",
             "Home energy bills \u2014 electricity, natural gas, propane, heating oil, and other deliverable fuel"
           ],
+          "answer": 3,
           "correct": 3,
+          "explain": "MEAP reduces energy insecurity by paying or partly paying home energy costs for the primary residence, either through an affordable monthly payment plan or a one-time direct payment.",
           "explanation": "MEAP reduces energy insecurity by paying or partly paying home energy costs for the primary residence, either through an affordable monthly payment plan or a one-time direct payment."
         },
         {
+          "q": "When does the Point of Pride Annual Transgender Surgery Fund accept applications?",
           "question": "When does the Point of Pride Annual Transgender Surgery Fund accept applications?",
           "type": "multiple-choice",
           "options": [
@@ -178,10 +194,13 @@
             "Rolling, with no annual deadline",
             "Jan 1 to Jan 31"
           ],
+          "answer": 1,
           "correct": 1,
+          "explain": "Applications open Nov 1 and close Nov 30 at 11:59 PM EST, and surgery must happen on or after March 1 of the following year; the May window belongs to the Point of Pride HRT Access Fund.",
           "explanation": "Applications open Nov 1 and close Nov 30 at 11:59 PM EST, and surgery must happen on or after March 1 of the following year; the May window belongs to the Point of Pride HRT Access Fund."
         },
         {
+          "q": "How does the Point of Pride HRT Access Fund deliver its 18 months of support?",
           "question": "How does the Point of Pride HRT Access Fund deliver its 18 months of support?",
           "type": "multiple-choice",
           "options": [
@@ -190,10 +209,13 @@
             "In kind \u2014 telemed visits, lab visits, Uber vouchers, gender-marker letters, and prescription cost coverage",
             "As a tax credit claimed at filing"
           ],
+          "answer": 2,
           "correct": 2,
+          "explain": "The HRT Access Fund is in-kind care delivered through partner telehealth providers (visits, labs, ride vouchers, letters, prescriptions) rather than cash, and only inside each provider's licensed service area.",
           "explanation": "The HRT Access Fund is in-kind care delivered through partner telehealth providers (visits, labs, ride vouchers, letters, prescriptions) rather than cash, and only inside each provider's licensed service area."
         },
         {
+          "q": "Which single contact point searches more than 27,000 Michigan programs?",
           "question": "Which single contact point searches more than 27,000 Michigan programs?",
           "type": "multiple-choice",
           "options": [
@@ -202,19 +224,39 @@
             "Michigan 211 \u2014 call 2-1-1 or 844-875-9211",
             "Equality Michigan"
           ],
+          "answer": 2,
           "correct": 2,
+          "explain": "Michigan 211's database lists 27,000+ programs across utilities, food, housing, transportation, and more; SCORE mentors businesses, the SBA District Office handles federal programs, and Equality Michigan is advocacy and victim services.",
           "explanation": "Michigan 211's database lists 27,000+ programs across utilities, food, housing, transportation, and more; SCORE mentors businesses, the SBA District Office handles federal programs, and Equality Michigan is advocacy and victim services."
         },
         {
-          "question": "As fetched on 2026-10-03, THAW was temporarily not accepting new energy-bill assistance applications.",
-          "type": "tf",
-          "correct": true,
+          "q": "As fetched on 2026-10-03, THAW had paused new energy-bill assistance applications. What did its homepage direct applicants to do?",
+          "question": "As fetched on 2026-10-03, THAW had paused new energy-bill assistance applications. What did its homepage direct applicants to do?",
+          "type": "multiple-choice",
+          "options": [
+            "Check back later; 2-1-1 (mi211.org) and MEAP were offered as alternative routes",
+            "Apply in person at any MDHHS office the same day",
+            "Pay a priority fee to join the application waitlist",
+            "Wait for THAW to mail a paper application to your home"
+          ],
+          "answer": 0,
+          "correct": 0,
+          "explain": "THAW's homepage said high demand had paused new applications and directed people to 2-1-1 (mi211.org) and MEAP \u2014 check back before applying.",
           "explanation": "THAW's homepage said high demand had paused new applications and directed people to 2-1-1 (mi211.org) and MEAP \u2014 check back before applying."
         },
         {
-          "question": "The Michigan SBDC charges small businesses a fee for its consulting services.",
-          "type": "tf",
-          "correct": false,
+          "q": "What does the Michigan SBDC charge small businesses for its consulting, training, and market research?",
+          "question": "What does the Michigan SBDC charge small businesses for its consulting, training, and market research?",
+          "type": "multiple-choice",
+          "options": [
+            "Nothing \u2014 the services are advertised as no-cost",
+            "A flat $50 fee per consulting session",
+            "A percentage of any loan the business receives",
+            "An annual small-business membership fee"
+          ],
+          "answer": 0,
+          "correct": 0,
+          "explain": "The Michigan SBDC advertises no-cost consulting, training, and market research; it charges nothing for advising and disburses no grants itself.",
           "explanation": "The Michigan SBDC advertises no-cost consulting, training, and market research; it charges nothing for advising and disburses no grants itself."
         }
       ]

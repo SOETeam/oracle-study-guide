@@ -2,7 +2,7 @@
   "topic": {
     "id": "dl-mi",
     "title": "Michigan Driver Licensing: Permit to License",
-    "description": "The Michigan adult pathway from eligibility and documents through the Temporary Instruction Permit, knowledge test, third-party road skills test, issuance and renewal \u2014 81 claims verified against official Michigan.gov and SOS sources on 2026-10-04.",
+    "description": "The Michigan adult pathway from eligibility and documents through the Temporary Instruction Permit, knowledge test, third-party road skills test, issuance and renewal \u2014 81 claims verified against official Michigan.gov and SOS sources on 2026-10-04. This guide is general information only, not legal advice; confirm details with the official source before you rely on them.",
     "icon": "\ud83d\ude97",
     "focus": "81 verified claims \u00b7 official Michigan.gov/SOS pages read 2026-10-04 \u00b7 MCL 257.311, 257.312a",
     "keyTerms": [
@@ -146,7 +146,8 @@
       "beginner": [
         {
           "q": "How long must an adult applicant hold a Temporary Instruction Permit and drive under supervision before taking the driving skills test?",
-          "type": "mc",
+          "question": "How long must an adult applicant hold a Temporary Instruction Permit and drive under supervision before taking the driving skills test?",
+          "type": "multiple-choice",
           "options": [
             "At least 90 days of supervised driving",
             "At least 30 days of supervised driving",
@@ -154,11 +155,14 @@
             "There is no supervised-driving waiting period"
           ],
           "answer": 1,
-          "explain": "The official adult page states that adults must first be issued a TIP and complete at least 30 days of supervised driving before they may take the driving skills test."
+          "correct": 1,
+          "explain": "The official adult page states that adults must first be issued a TIP and complete at least 30 days of supervised driving before they may take the driving skills test.",
+          "explanation": "The official adult page states that adults must first be issued a TIP and complete at least 30 days of supervised driving before they may take the driving skills test."
         },
         {
           "q": "How long is a Temporary Instruction Permit valid from the date it is issued?",
-          "type": "mc",
+          "question": "How long is a Temporary Instruction Permit valid from the date it is issued?",
+          "type": "multiple-choice",
           "options": [
             "30 days",
             "90 days",
@@ -166,11 +170,14 @@
             "180 days"
           ],
           "answer": 3,
-          "explain": "TIPs are valid for 180 days; if the driving skills test is not passed inside that window the whole process restarts with a new TIP application at an SOS office. A passed knowledge test result, by contrast, stays valid for one year."
+          "correct": 3,
+          "explain": "TIPs are valid for 180 days; if the driving skills test is not passed inside that window the whole process restarts with a new TIP application at an SOS office. A passed knowledge test result, by contrast, stays valid for one year.",
+          "explanation": "TIPs are valid for 180 days; if the driving skills test is not passed inside that window the whole process restarts with a new TIP application at an SOS office. A passed knowledge test result, by contrast, stays valid for one year."
         },
         {
           "q": "What does a Temporary Instruction Permit cost in Michigan?",
-          "type": "mc",
+          "question": "What does a Temporary Instruction Permit cost in Michigan?",
+          "type": "multiple-choice",
           "options": [
             "$45",
             "$25",
@@ -178,11 +185,14 @@
             "No fee"
           ],
           "answer": 1,
-          "explain": "The TIP fee is $25. The $6.50 figure is the online knowledge test, $45 is a first-issue enhanced license, and the in-office knowledge test itself carries no fee."
+          "correct": 1,
+          "explain": "The TIP fee is $25. The $6.50 figure is the online knowledge test, $45 is a first-issue enhanced license, and the in-office knowledge test itself carries no fee.",
+          "explanation": "The TIP fee is $25. The $6.50 figure is the online knowledge test, $45 is a first-issue enhanced license, and the in-office knowledge test itself carries no fee."
         },
         {
           "q": "Besides your TIP, which vehicle documents must be present for the road skills test?",
-          "type": "mc",
+          "question": "Besides your TIP, which vehicle documents must be present for the road skills test?",
+          "type": "multiple-choice",
           "options": [
             "The vehicle title and a bill of sale",
             "Current insurance only \u2014 registration is checked at the office later",
@@ -190,11 +200,14 @@
             "Nothing, because the examiner pulls records from the state system"
           ],
           "answer": 2,
-          "explain": "The examiner checks a valid certificate of Michigan No-Fault insurance, vehicle registration and a license plate with the correct year's tab, and inspects the vehicle before any testing \u2014 a vehicle that fails the inspection cancels the test."
+          "correct": 2,
+          "explain": "The examiner checks a valid certificate of Michigan No-Fault insurance, vehicle registration and a license plate with the correct year's tab, and inspects the vehicle before any testing \u2014 a vehicle that fails the inspection cancels the test.",
+          "explanation": "The examiner checks a valid certificate of Michigan No-Fault insurance, vehicle registration and a license plate with the correct year's tab, and inspects the vehicle before any testing \u2014 a vehicle that fails the inspection cancels the test."
         },
         {
           "q": "How many components does the driving skills test have, and how long does it take?",
-          "type": "mc",
+          "question": "How many components does the driving skills test have, and how long does it take?",
+          "type": "multiple-choice",
           "options": [
             "Three components, about 45 minutes to an hour and a half",
             "Two components, about 20 minutes",
@@ -202,11 +215,14 @@
             "One component, an open drive with no inspection"
           ],
           "answer": 0,
-          "explain": "The test has three components \u2014 vehicle inspection, basic control skills and on-the-road driving \u2014 and runs about 45 minutes to an hour and a half. Failing any one component terminates the test, so a new appointment is required and only one skills test may be taken in 24 hours."
+          "correct": 0,
+          "explain": "The test has three components \u2014 vehicle inspection, basic control skills and on-the-road driving \u2014 and runs about 45 minutes to an hour and a half. Failing any one component terminates the test, so a new appointment is required and only one skills test may be taken in 24 hours.",
+          "explanation": "The test has three components \u2014 vehicle inspection, basic control skills and on-the-road driving \u2014 and runs about 45 minutes to an hour and a half. Failing any one component terminates the test, so a new appointment is required and only one skills test may be taken in 24 hours."
         },
         {
           "q": "What are the first-issue fees for a standard and an enhanced Michigan driver's license?",
-          "type": "mc",
+          "question": "What are the first-issue fees for a standard and an enhanced Michigan driver's license?",
+          "type": "multiple-choice",
           "options": [
             "$45 standard and $25 enhanced",
             "$6.50 standard and $25 enhanced",
@@ -214,11 +230,14 @@
             "$18 standard and $38 enhanced"
           ],
           "answer": 2,
-          "explain": "First issue is $25 for a standard license and $45 for an enhanced license. $18 and $38 are standard and enhanced renewal prices, while $6.50 is the online knowledge test."
+          "correct": 2,
+          "explain": "First issue is $25 for a standard license and $45 for an enhanced license. $18 and $38 are standard and enhanced renewal prices, while $6.50 is the online knowledge test.",
+          "explanation": "First issue is $25 for a standard license and $45 for an enhanced license. $18 and $38 are standard and enhanced renewal prices, while $6.50 is the online knowledge test."
         },
         {
           "q": "What is the minimum age to apply for a GDL Level 1 learner's license?",
-          "type": "mc",
+          "question": "What is the minimum age to apply for a GDL Level 1 learner's license?",
+          "type": "multiple-choice",
           "options": [
             "14 years and 9 months",
             "15 years and 6 months",
@@ -226,11 +245,14 @@
             "16 years"
           ],
           "answer": 0,
-          "explain": "Level 1 begins at age 14 years and 9 months, with Segment 1 completed and passed, a parent or guardian present at the office, and the $25 licensing fee paid. Level 2 still requires age 16 plus a 90-day clean record."
+          "correct": 0,
+          "explain": "Level 1 begins at age 14 years and 9 months, with Segment 1 completed and passed, a parent or guardian present at the office, and the $25 licensing fee paid. Level 2 still requires age 16 plus a 90-day clean record.",
+          "explanation": "Level 1 begins at age 14 years and 9 months, with Segment 1 completed and passed, a parent or guardian present at the office, and the $25 licensing fee paid. Level 2 still requires age 16 plus a 90-day clean record."
         },
         {
           "q": "Which channels can replace a lost or stolen Michigan license?",
-          "type": "mc",
+          "question": "Which channels can replace a lost or stolen Michigan license?",
+          "type": "multiple-choice",
           "options": [
             "By mail only, and only from inside Michigan",
             "Replacement is not possible once a license has been issued",
@@ -238,19 +260,39 @@
             "Online through e-Services, by mail or fax while out of state, at a self-service station, or in person at an office"
           ],
           "answer": 3,
-          "explain": "The replacement page lists online service, mail or fax while out of state (temporary permit included), self-service stations (which print a temporary credential) and office visits averaging about 20 minutes; the duplicate operator license fee is $9."
+          "correct": 3,
+          "explain": "The replacement page lists online service, mail or fax while out of state (temporary permit included), self-service stations (which print a temporary credential) and office visits averaging about 20 minutes; the duplicate operator license fee is $9.",
+          "explanation": "The replacement page lists online service, mail or fax while out of state (temporary permit included), self-service stations (which print a temporary credential) and office visits averaging about 20 minutes; the duplicate operator license fee is $9."
         },
         {
-          "q": "A standard Michigan license expires every 4 years on the birthday, and renewal opens up to one year before expiration.",
-          "type": "tf",
-          "answer": true,
-          "explain": "A standard license runs a 4-year cycle; renewal opens up to 1 year before expiration and remains possible up to 4 years after it, with late fees. An in-person photo and vision visit is required about every 12 years."
+          "q": "How does a standard Michigan driver license renew?",
+          "question": "How does a standard Michigan driver license renew?",
+          "type": "multiple-choice",
+          "options": [
+            "Every 4 years, expiring on your birthday, with renewal open up to one year before expiration",
+            "Every 2 years, with renewal open up to 30 days before expiration",
+            "Every 6 years, and only after the license has already expired",
+            "Every 4 years, and only through a Secretary of State self-service kiosk"
+          ],
+          "answer": 0,
+          "correct": 0,
+          "explain": "A standard license runs a 4-year cycle; renewal opens up to 1 year before expiration and remains possible up to 4 years after it, with late fees. An in-person photo and vision visit is required about every 12 years.",
+          "explanation": "A standard license runs a 4-year cycle; renewal opens up to 1 year before expiration and remains possible up to 4 years after it, with late fees. An in-person photo and vision visit is required about every 12 years."
         },
         {
-          "q": "Converting to REAL ID costs extra even when you do it at the time of renewing your license.",
-          "type": "tf",
-          "answer": false,
-          "explain": "There is no added charge for converting to REAL ID if you do so at the time of renewing or replacing your license or ID. Otherwise a correction fee applies: $9 for a license, $10 for an ID."
+          "q": "What does converting to REAL ID cost when you do it at the same time as renewing or replacing your license or ID?",
+          "question": "What does converting to REAL ID cost when you do it at the same time as renewing or replacing your license or ID?",
+          "type": "multiple-choice",
+          "options": [
+            "No added charge",
+            "A $9 correction fee",
+            "A $10 correction fee",
+            "A $25 REAL ID surcharge"
+          ],
+          "answer": 0,
+          "correct": 0,
+          "explain": "There is no added charge for converting to REAL ID if you do so at the time of renewing or replacing your license or ID. Otherwise a correction fee applies: $9 for a license, $10 for an ID.",
+          "explanation": "There is no added charge for converting to REAL ID if you do so at the time of renewing or replacing your license or ID. Otherwise a correction fee applies: $9 for a license, $10 for an ID."
         }
       ]
     }
