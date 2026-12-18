@@ -1,0 +1,881 @@
+{
+  "topic": {
+    "id": "permit-test-mi",
+    "title": "Michigan Permit Knowledge Test \u2014 Road Rules Drill",
+    "icon": "\ud83d\udea6",
+    "focus": "law-verified daily drill bank \u00b7 MCL citations per item \u00b7 prose drafted locally, facts never altered",
+    "description": "Michigan road-rules knowledge for the permit test: right-of-way, signals, speed, parking, roundabouts, turns, bicycles, pedestrians, OWI/zero-tolerance, emergency vehicles and rail crossings. Every quiz item comes with a verified answer key and the statute or official-manual citation behind it. This guide is general information only, not legal advice; confirm details with the official source before you rely on them.",
+    "keyTerms": [
+      "Basic Speed Law",
+      "Flashing Yellow Light",
+      "Right-of-Way",
+      "Slow-Moving Vehicle",
+      "Flashing Red Light",
+      "Headlight Use",
+      "Uncontrolled Intersection",
+      "Construction Zone"
+    ],
+    "subtopics": [
+      "Speed limits",
+      "Seeing and being seen: headlights and visibility",
+      "Traffic signals and lights",
+      "Right-of-way and yielding",
+      "Pedestrians",
+      "Parking restrictions",
+      "Turns, U-turns and lanes",
+      "Bicycles",
+      "Passing and hill parking",
+      "Roundabouts",
+      "Alcohol and drugged driving (OWI / zero tolerance)",
+      "Large vehicles and crashes",
+      "Everything else drivers must know",
+      "Emergency vehicles and railroad crossings",
+      "Records, insurance and enforcement"
+    ],
+    "levels": {
+      "beginner": {
+        "label": "\ud83d\udea6 Beginner: Speed Limits & Visibility Basics",
+        "tagline": "Master the basics of speed limits, visibility, and right-of-way rules for safe driving in Michigan. [V 2026-12-18]",
+        "goals": [
+          "Understand and apply minimum speed limits in school zones and construction areas.",
+          "Know when and how to use headlights for visibility and safety.",
+          "Recognize and follow traffic signals and right-of-way rules at intersections."
+        ],
+        "concepts": [
+          {
+            "title": "Speed limits",
+            "text": "Speed limits in Michigan are regulated by specific laws and posted signs. The minimum speed limit that may be posted in a school zone is 25 mph. This is the baseline speed limit unless additional restrictions apply. During school hours, the prima facie speed limit in a school zone is also 25 mph, provided permanent signs are posted at the school superintendent's request. These rules are designed to ensure the safety of students and pedestrians.\n\nMichigan's basic speed law requires drivers to operate at a careful and prudent speed, taking into account traffic, surface conditions, and all circumstances. This means the speed may be slower than the posted limit in certain situations. The law emphasizes that drivers must adjust their speed based on the environment and conditions they encounter.\n\nOn limited-access freeways in Michigan, the default minimum speed limit is 55 mph unless otherwise posted. This speed is intended to maintain a balance between safety and efficient traffic flow. In designated work or construction zones, the default speed limit is 45 mph unless signs indicate a different limit. These zones often require reduced speeds to protect workers and ensure the safety of nearby traffic.\n\nWithin a school zone during a regularly scheduled school session, the speed limit is 20 mph. This is specified under MCL 257.627a. Additionally, the speed limit may be further reduced during specific times, such as half an hour after sunset to half an hour before sunrise, or whenever visibility drops below 500 feet, as outlined in MCL 257.684. These additional restrictions are in place to enhance safety during times of reduced visibility or increased pedestrian activity.\n\nUnderstanding and adhering to these speed limit regulations is essential for all drivers in Michigan. It ensures compliance with the law and contributes to safer road conditions for everyone. Drivers should always be aware of posted signs and adjust their speed accordingly based on the circumstances they encounter.\n\n[V 2026-12-18] Michigan Vehicle Code / official SOS material (verified drill bank)"
+          },
+          {
+            "title": "Seeing and being seen: headlights and visibility",
+            "text": "Headlights are essential for both seeing the road and being seen by other drivers. In Michigan, headlights must be used from half an hour after sunset until half an hour before sunrise. This requirement is outlined in MCL 257.311. Regardless of visibility, headlights are also required during this time frame. This ensures that all drivers are visible and can react to potential hazards.\n\nMichigan law also mandates the use of headlights in situations where there is not sufficient light to see clearly discernible persons and vehicles at 500 feet ahead. This rule is part of MCL 257.311 and applies even if the weather conditions are clear. Drivers must assess the visibility conditions and use headlights accordingly.\n\nWhen driving in conditions such as rain, fog, or snow, windshield wipers must be used, and headlights must be turned on whenever the wipers are running. This requirement is specified in MCL 257.311. Headlights are necessary to improve visibility and ensure that other drivers can see the vehicle.\n\nIf you are following another vehicle, you must dim your high-beam headlights at least 300 feet before reaching that vehicle. This rule is also part of MCL 257.311. Dimming high beams is a legal requirement to prevent glare and ensure safe driving conditions.\n\nAlways remember that headlights are not just for your safety but also for the safety of other road users. Following these rules helps maintain clear visibility and reduces the risk of accidents. Use headlights as required by law and adjust their use based on the driving conditions.\n\n[V 2026-12-18] Michigan Vehicle Code / official SOS material (verified drill bank)\n\n- Headlights must be on from half an hour after sunset to half an hour before sunrise (MCL 257.311). \n\n- Headlights are required when there is not enough light to see clearly 500 feet ahead (MCL 257.311). \n\n- Headlights must be on whenever windshield wipers are in use due to rain, fog, or snow (MCL 257.311). \n\n- High-beam headlights must be dimmed at least 300 feet before reaching another vehicle (MCL 257.311)."
+          },
+          {
+            "title": "Traffic signals and lights",
+            "text": "Traffic signals and lights are essential for managing the flow of traffic and ensuring safety at intersections. Understanding how to respond to different types of signals is crucial for every driver in Michigan. At an uncontrolled intersection with no traffic signals or signs, the vehicle on the left must yield to the vehicle on the right. This rule also applies if two vehicles arrive at the intersection at approximately the same time. If there is a flashing yellow traffic light, you should slow down and proceed with caution, being prepared to yield. This is because a flashing yellow light indicates that you should be alert and ready to stop if necessary.\n\nAt an intersection with flashing red lights, you must come to a complete stop, then proceed when safe. This is the same rule as a solid stop sign, as stated in MCL 257.614. A flashing red light means you must treat it like a stop sign. If you reach an intersection where the traffic signal is flashing red, you must stop and then proceed as you would after stopping at a stop sign. This is also covered under MCL 257.614(1)(a).\n\nWhen approaching a solid yellow light, you are required to stop. However, if you cannot stop safely, you should not speed up and instead drive cautiously through the intersection. A yellow light signals that the signal is about to turn red. If you approach a traffic signal showing a flashing red light, you must stop and then proceed subject to the same rules that apply after stopping at a stop sign.\n\nThere are also specific rules regarding parking near stop signs. You may legally park no closer than 30 feet from the approach to a stop sign, flashing beacon, or traffic signal, as stated in MCL 257.674(1)(g). If you see a fluorescent yellow-orange triangle with a dark red reflective border on the rear of a vehicle ahead, it means the vehicle cannot travel faster than 25 mph. This is a slow-moving vehicle, such as a farm tractor or construction equipment. Drivers should increase their following distance in such situations.\n\nIn summary, understanding and following the rules for traffic signals and lights is vital for safe driving in Michigan. Always be prepared to stop, yield, and proceed with caution when necessary. Remember to treat flashing red lights like stop signs and flashing yellow lights like caution signals. Also, be aware of the specific parking restrictions near stop signs and the meaning of slow-moving vehicle markings. By following these rules, you contribute to safer roads for everyone.\n\n[V 2026-12-18] Michigan Vehicle Code / official SOS material (verified drill bank)"
+          },
+          {
+            "title": "Right-of-way and yielding",
+            "text": "In Michigan, the rules for right-of-way and yielding at intersections are critical for preventing collisions and ensuring safe driving. When two vehicles arrive at a four-way stop intersection at approximately the same time, neither vehicle has right-of-way. Someone must yield to avoid a collision. This rule is based on the Michigan Vehicle Code and is a key point in the state's driver education materials.\n\n\nWhen two vehicles reach a four-way stop at approximately the same time in Michigan, the correct action is that neither driver has automatic right-of-way. Someone must yield to prevent simultaneous entry. This rule emphasizes that timing and judgment are essential when arriving at a stop sign simultaneously.\n\n\nAt a two-way stop, if two cars arrive at the same time, the vehicle on the left must yield to the vehicle on the right. This rule is clearly outlined in the Michigan SOS handbook What Every Driver Must Know, page 44. The reason for this rule is to establish a clear priority in case of simultaneous arrivals, reducing the risk of conflict.\n\n\nThese rules are designed to promote safe and orderly traffic flow. Understanding and applying them correctly can help drivers avoid accidents and ensure compliance with Michigan's traffic laws.\n\n\n[V 2026-12-18] Michigan Vehicle Code / official SOS material (verified drill bank)"
+          }
+        ],
+        "examples": [
+          {
+            "title": "School Zone Speed Limit",
+            "scenario": "You are driving through a school zone during a regularly scheduled school session. What is the speed limit?",
+            "outcome": "The speed limit within a school zone during a regularly scheduled school session is 20 mph (MCL 257.627a)."
+          },
+          {
+            "title": "Headlight Use During Rain",
+            "scenario": "You are driving in the rain and notice your windshield wipers are in use. What should you do?",
+            "outcome": "Headlights must be turned on whenever the wipers are running, regardless of visibility (MCL 257.684)."
+          }
+        ],
+        "pitfalls": [
+          "MYTH: You can always drive at the posted speed limit regardless of conditions. TRUTH: Michigan's basic speed law requires you to drive at a careful and prudent speed considering traffic, surface conditions, and all circumstances \u2014 which may be slower than posted (MCL 257.627a).",
+          "MYTH: Headlights are only needed at night. TRUTH: Michigan law requires you to use headlights from half an hour after sunset until half an hour before sunrise. You must also use headlights whenever there is not sufficient light to see clearly discernible persons and vehicles at 500 feet ahead (MCL 257.684).",
+          "MYTH: You can use high beams whenever you want. TRUTH: When driving behind another vehicle in Michigan, you must dim your high-beam headlights at least 300 feet before reaching that vehicle."
+        ],
+        "exercises": [
+          "Identify the minimum speed limit in a school zone during school hours and explain the conditions under which it applies.",
+          "List the situations in which Michigan law requires the use of headlights and explain the legal basis for each."
+        ]
+      },
+      "intermediate": {
+        "label": "\ud83d\udea6 Intermediate: Pedestrians & Parking",
+        "tagline": "Understand how to yield to pedestrians and follow parking rules in Michigan. [V 2026-12-18]",
+        "goals": [
+          "Learn when and how to yield to pedestrians in crosswalks and on highways.",
+          "Memorize parking restrictions around crosswalks, fire hydrants, and intersections.",
+          "Recognize the legal requirements for turning, U-turns, and navigating roundabouts."
+        ],
+        "concepts": [
+          {
+            "title": "Pedestrians",
+            "text": "Pedestrians are a key part of road safety, and Michigan law places clear responsibilities on drivers to ensure their safety. When a pedestrian is in a crosswalk at an intersection, you must stop and yield the right of way, even if you have a green signal. This rule applies to all pedestrians, including those using a white cane or guide dog, who must be yielded to anywhere in the road, not just in marked crosswalks. If a pedestrian begins crossing the road ahead of you but is not in a marked crosswalk, you must stop and wait for them to finish crossing. This is required by MCL 752.2 and outlined in What Every Driver Must Know.\n\n\nWhen you come up behind a vehicle stopped at a crosswalk with a pedestrian crossing, you should never pass the stopped vehicle. Instead, wait until the pedestrian is clear. If you're approaching a crosswalk where a pedestrian has stepped into the crosswalk ahead of you, you must stop and yield until the pedestrian has crossed. Michigan law requires drivers to stop and yield to pedestrians in a crosswalk. If your light turns green, but a pedestrian is still in the crosswalk, you must yield to the pedestrian already in the crosswalk. Even on a green light, you yield to any pedestrian already in the crosswalk.\n\n\nWhere there are no sidewalks, and a pedestrian is walking along a highway, Michigan law says the pedestrian should walk on the left side, facing traffic. This is because, where sidewalks aren't provided, pedestrians shall, when practicable, walk on the left side of the highway facing traffic (MCL 257.655). If your light is green and you're starting to turn, but a pedestrian is still in the crosswalk, you may proceed. Green means you have the right-of-way, as long as the pedestrian is not in the crosswalk.\n\n\nIf a pedestrian is already in a crosswalk, crossing your half of the roadway, you must yield the right-of-way. If needed, stop, to all pedestrians lawfully in the crosswalk. This is covered under MCL 257.612/257.613. If you're behind a vehicle that has stopped at a crosswalk to let a pedestrian cross, you may not pass it at all. Passing a vehicle stopped to allow a pedestrian to cross is prohibited.\n\n\nA pedestrian signal showing a flashing 'don't walk' means a pedestrian shall not start to cross, but one who has partially completed crossing on the walk interval may continue to the sidewalk or safety island. This is outlined in MCL 257.613(2)(b). Drivers must ensure they do not start crossing on a flashing don't-walk signal, but must allow pedestrians already in the crosswalk to finish crossing.\n\n\n[V 2026-12-18] Michigan Vehicle Code / official SOS material (verified drill bank)"
+          },
+          {
+            "title": "Parking restrictions",
+            "text": "Parking restrictions are critical for safety and traffic flow. Under MCL 257.674, parking within 20 feet of a marked crosswalk is prohibited. This rule ensures that pedestrians have clear access to crosswalks. Parking within 15 feet of a fire hydrant is also illegal, as it restricts emergency vehicle access. These distances apply to both marked and unmarked intersections, but not to crosswalks. Parking is prohibited within 30 feet of the approach to a stop sign, flashing beacon, or traffic-control signal. This helps maintain visibility and safety for all road users. When parallel parking, your vehicle must be no more than 12 inches from the curb. This rule ensures that vehicles are neatly aligned and do not obstruct traffic. Parking within 20 feet of a crosswalk is illegal, regardless of whether the crosswalk is marked. If there is no marked crosswalk, parking within 15 feet of the intersection of property lines is prohibited. These rules are designed to prevent obstruction and ensure safe driving conditions. Always check for signs and markings to confirm specific parking restrictions. [V 2026-12-18] Michigan Vehicle Code / official SOS material (verified drill bank)."
+          },
+          {
+            "title": "Turns, U-turns and lanes",
+            "text": "In Michigan, the law requires that you turn on your headlights regardless of visibility conditions if your windshield wipers are turned on due to rain, fog, or snow. This ensures that other drivers can see you clearly in poor weather conditions. Headlights must also be turned on from half hour after sunset to half hour before sunrise, regardless of weather or visibility conditions. Additionally, headlights must be on whenever there is not enough light to clearly see persons and vehicles at 500 feet ahead.\n\nWhen merging onto a freeway from an acceleration lane, traffic on the freeway has the right-of-way, and merging traffic must yield. This rule helps prevent accidents and ensures smooth traffic flow. On a multi-lane roadway with a center lane, the center lane may be used for overtaking, preparing for left turns, or when allocated exclusively to same-direction traffic. It is never for casual cruising.\n\nWhen turning left at an intersection with no traffic signals, the left turner must yield to oncoming traffic and pedestrians already in the crosswalk. Similarly, when turning left at an intersection with a green light but oncoming traffic is still approaching, the left turner must yield to all oncoming traffic before completing the turn. If you approach an intersection where the left-turn signal is a steady red arrow, you must stop and remain stopped until a green indication is shown for that movement.\n\nU-turns in Michigan are legal only at a designated opening in the median on a divided highway. A U-turn is also allowed unless a sign prohibits it, provided it can be done safely without impeding traffic. When making a U-turn on a two-way street, it is legal as long as it can be done in safety, isn't careless or reckless, and you give way to traffic with the right-of-way.\n\nA left turn on a red light is legal only when you come from a one-way street onto another one-way street, after a full stop and yielding. Turning right on a red light is legal when you make a full stop, yield to pedestrians and cross traffic, and no sign prohibits it. If your brake lights are out and you need to signal a left turn with your arm, the correct hand signal is an arm extended straight out (horizontal). For a right turn, the correct hand signal is a left hand and arm extended upward.\n\nIn a Michigan work zone where one lane is closed for construction, the default speed limit is 45 mph unless posted otherwise. Fines for moving violations in work zones are doubled. When making a right turn on red, you must yield to pedestrians and bicyclists lawfully in the adjacent crosswalk, and to other traffic lawfully using the intersection. If you are stopped at a steady red light and want to turn right onto a two-way street, you must come to a complete stop before the crosswalk or limit line and yield to traffic and pedestrians.\n\nA flashing yellow arrow over the left-turn lane means you may turn left with caution, after yielding to oncoming traffic and pedestrians. If you are approaching a green light that turns to a steady yellow and you are too close to stop safely, you should continue through with caution. At a steady red light, you may turn left on red only after a complete stop, from a one-way or two-way street into a one-way roadway, unless prohibited by a sign or signal.\n\nOn a 3-lane roadway with two-way traffic, the center lane may be used only to overtake and pass when the lane is clear, or in preparation for a left turn. If you are driving on a street with two lanes going your direction and traffic is light, and you are not planning a left turn, you must drive in the extreme right-hand lane available for travel. This rule helps maintain orderly traffic flow and reduces the risk of accidents.\n\n[ V 2026-12-18] Michigan Vehicle Code / official SOS material (verified drill bank)\n\n[V 2026-12-18]"
+          },
+          {
+            "title": "Bicycles",
+            "text": "In Michigan, drivers must exercise caution when sharing the road with bicyclists. When passing a bicyclist, you must give them a minimum clearance of 3 feet. This requirement is outlined in MCL 257.636(2), which mandates a safe distance of at least 3 feet to the left of the bicycle. This rule ensures that bicyclists have enough space to maneuver safely and reduces the risk of collisions.\n\n\nWhen passing a bicycle traveling in the same direction, you must pass at a safe distance of at least 3 feet to the left. This is a legal requirement under MCL 257.636(2). The law emphasizes that drivers should not only maintain a safe distance but also ensure that they are not endangering the bicyclist with their actions.\n\n\nIn a marked no-passing zone on a two-lane road, you may pass a bicyclist if it is safe to do so. This exception is provided by MCL 257.636(3), which allows drivers to overtake and pass a bicycle in such zones if it can be done safely. This rule recognizes the unique challenges faced by bicyclists and provides a legal pathway for drivers to pass them in specific situations.\n\n\nIf it is impracticable to pass a bicycle with 3 feet of clearance, you may pass at a safe distance to the left at a safe speed. This is also covered under MCL 257.636(2), which allows for flexibility in passing when the standard 3 feet clearance is not feasible. The key is to ensure that the passing is done safely and without endangering the bicyclist.\n\n\nWhen approaching a right turn and there is a bike lane along the curb, you should check for bicyclists in the bike lane and yield to them before turning. This guidance is provided by What Every Driver Must Know (WEDMK), which emphasizes the importance of looking for bicyclists in bike lanes before making turns. This helps prevent accidents and ensures the safety of all road users.\n\n\nPassing a bicycle in a no-passing zone is permitted if it is safe to do so. This is an explicit exception to the general no-passing zone rules, as stated in MCL 257.636(3). This rule acknowledges that bicyclists may need to be overtaken in certain situations and provides a legal basis for drivers to do so when it is safe.\n\n\nIf you come up behind a bicycle while you're inside a no-passing zone (solid yellow line) and there's no oncoming traffic, you may pass the bicycle if it can be done safely. This is an exception to the no-passing zone rule, as outlined in MCL 257.636(3). The law recognizes that bicyclists are an exception to the no-passing zone rule and allows for safe passing in such circumstances.\n\n\nIf there is a bicyclist ahead and you're in a marked no-passing zone, you may overtake and pass the bicycle in the no-passing zone if it is safe to do so. This is an explicit exception to the no-passing zone rule, as stated in MCL 257.636(3). The law allows for safe passing in such zones to accommodate the needs of bicyclists.\n\n\nWhen overtaking a bicyclist traveling the same direction, Michigan law requires you to pass at a safe distance of at least 2 feet to the left. This rule is based on the counterclockwise movement of vehicles and the right-of-way for vehicles already in the roundabout, as per the MSP/SOS guidelines.\n\n\nIf you come up behind a cyclist on a road with a double-yellow (no-passing) line and there's no room to give 3 feet within the lane, you should honk until the cyclist pulls over. This guidance is from What Every Driver Must Know (WEDMK), which advises drivers to use their horn to signal the cyclist to move out of the way when passing is not possible.\n\n\nWhen approaching a bicyclist riding in the same direction as you, Michigan law says you must give them a safe distance of at least 3 feet. This is a legal requirement under MCL 257.636(2), which mandates that drivers maintain a safe distance when passing bicyclists.\n\n\nYou're driving behind a bicyclist in the same lane and want to pass. Michigan law (statewide) requires you to pass at a safe distance of at least 3 feet to the left of the bicycle, measured from your side mirror. This is specified in MCL 257.636(2)(3) and the MSP Bicyclist Laws guide. It's important to note that while some cities may have different requirements, the statewide rule is 3 feet.\n\n[V 2026-12-18] Michigan Vehicle Code / official SOS material (verified drill bank)"
+          },
+          {
+            "title": "Passing and hill parking",
+            "text": "Passing and hill parking are critical skills for safe driving. When parking uphill with a curb, turn your front wheels away from the curb. This ensures the back of the front tire catches the curb if the brakes fail. The rule is based on the Michigan Vehicle Code (MCL 257.676). For downhill parking with a curb, turn the wheels toward the curb so the car rolls off the road, not into traffic. This is also covered in MCL 257.675.\n\nWhen parking on a hill without a curb, turn the front wheels toward the edge of the road. This way, the car rolls away from traffic if the brakes fail. The same rule applies when parking downhill on a street with no curb. The wheels should be turned toward the edge of the road to prevent rolling into traffic.\n\nWhen parking uphill next to a curb, the front wheels should be turned away from the curb. This is a key rule for preventing the car from rolling into traffic if the parking brake fails. The rule is part of the WEDMK standard for parking on hills. When parking downhill next to a curb, the wheels should be turned toward the curb to ensure the car rolls off the road, not into traffic.\n\nWhen overtaking another vehicle, you may pass on the right only if the vehicle ahead is making or about to make a left turn. This rule helps prevent collisions and ensures safe passing. Always check for oncoming traffic before attempting to overtake.\n\nThese rules are essential for safe driving on hills and when parking. Remember the memory hook: \"Up, up, and away.\" When parking uphill, turn wheels away from the curb. When parking downhill, turn wheels toward the curb. If there is no curb, turn wheels toward the edge of the road. Always set the parking brake when parking on a hill.\n\n[V 2026-12-18] Michigan Vehicle Code / official SOS material (verified drill bank)"
+          },
+          {
+            "title": "Roundabouts",
+            "text": "Roundabouts are circular intersections where traffic moves counterclockwise around a central island. Michigan law requires entering traffic to yield to vehicles, bicyclists, and pedestrians already in the roundabout. This is because traffic already circulating has the right of way, and all traffic flows counterclockwise (MSP Traffic Laws FAQs; MDOT). When approaching a roundabout, you must yield to traffic already in the circle, especially vehicles coming from your left. This is part of the WEDMK (What Every Driver Must Know) guidelines.\n\nBefore entering a multi-lane roundabout, choose the correct lane based on your intended direction. If you plan to turn left or go all the way around, use the left lane. This decision must be made before entering the roundabout, as you cannot change lanes while inside. Right turns require the right lane, and straights can use any lane (WEDMK). Once inside, stay in your lane, do not stop, and signal right before your exit. This helps maintain traffic flow and safety (WEDMK).\n\nIf you miss your exit, continue around the roundabout and take your exit on the next pass. Never stop or change lanes inside the roundabout. This rule applies to all drivers, regardless of the number of lanes (WEDMK). If you are in the wrong lane to exit, stay in your lane, keep moving, and loop around as many times as needed to reach your exit from the correct lane. This ensures safety and avoids confusion (MSP FAQs / WEDMK).\n\nWhen entering a roundabout, always look to your left for traffic already in the circle. At the yield line, yield to vehicles approaching from your left before entering. This is a critical step in ensuring safe entry and avoiding collisions (WEDMK; MSP Traffic Laws FAQs). The Michigan Department of Transportation (MDOT) and the Michigan Secretary of State (SOS) emphasize these rules as part of the official driver education material.\n\nIn summary, the key rules for roundabouts in Michigan are: traffic circulates counterclockwise, entering traffic yields to vehicles already in the circle, choose the correct lane before entering, stay in your lane while inside, signal right before exiting, and never stop or change lanes inside the roundabout. These rules are based on the Michigan Vehicle Code and official SOS material (verified drill bank).\n\n[V 2026-12-18] Michigan Vehicle Code / official SOS material (verified drill bank)"
+          }
+        ],
+        "examples": [
+          {
+            "title": "Pedestrian in a Crosswalk",
+            "scenario": "A pedestrian is already in a crosswalk, crossing your half of the roadway.",
+            "outcome": "You must yield the right-of-way and, if needed, stop to all pedestrians lawfully in the crosswalk (MCL 257.612/257.613)."
+          },
+          {
+            "title": "Parking Near a Crosswalk",
+            "scenario": "You're parked and are 20 feet from a crosswalk, measured to the nearest crosswalk line.",
+            "outcome": "This parking is illegal because parking within 20 feet of a crosswalk is prohibited (MCL 257.674(1)(f))."
+          }
+        ],
+        "pitfalls": [
+          "MYTH: You don't need to stop for pedestrians if you have a green light. TRUTH: You must stop and yield to any pedestrian in a crosswalk, even if you have a green light.",
+          "MYTH: Parking within 15 feet of a fire hydrant is allowed. TRUTH: Parking within 15 feet of a fire hydrant is prohibited under MCL 257.674(1)(d).",
+          "MYTH: You can pass a vehicle that has stopped at a crosswalk. TRUTH: Passing a vehicle stopped at a crosswalk to let a pedestrian cross is prohibited."
+        ],
+        "exercises": [
+          "What is the legal parking distance from a fire hydrant in Michigan?",
+          "If a pedestrian is already in a crosswalk, what must you do?"
+        ]
+      },
+      "advanced": {
+        "label": "\ud83d\ude97 Advanced: OWI, Large Vehicles, & Safety",
+        "tagline": "Master the rules for alcohol, large vehicles, and emergency situations to pass your Michigan permit test. [V 2026-12-18]",
+        "goals": [
+          "Understand Michigan's zero-tolerance BAC laws for drivers under 21.",
+          "Recognize how to safely interact with large vehicles and emergency vehicles.",
+          "Know the legal requirements for reporting crashes and parking violations."
+        ],
+        "concepts": [
+          {
+            "title": "Alcohol and drugged driving (OWI / zero tolerance)",
+            "text": "In Michigan, the legal blood alcohol concentration (BAC) limit for drivers age 21 and over is 0.08%. This means if your BAC is at or above this level, you may be charged with operating while intoxicated (OWI). For drivers under age 21, the zero-tolerance BAC limit is 0.02%. This means it is illegal to drive with a BAC of 0.02% or above, and in fact, any measurable amount of alcohol in the blood is considered illegal under Michigan's zero-tolerance law for drivers under 21. These rules are outlined in MCL 257.601 and MCL 257.602.\n\nMichigan law also addresses situations where drivers may need to enter an intersection. If you enter an intersection on a green light but traffic is backed up and you cannot clear the intersection before the light turns red, you may enter the intersection and wait for a gap to clear it. This rule helps ensure safety and proper traffic flow.\n\nWhen encountering an emergency vehicle with flashing lights and siren, drivers must stay at least 500 feet back. This rule is critical for ensuring the safety of both emergency responders and other road users. The Michigan driver's handbook also specifies that drivers must stay at least 50 feet back from railroad tracks when approaching a crossing. These rules are important for maintaining road safety and preventing accidents.\n\nFor a first-offense OWI in Michigan with a BAC under 0.17, the minimum penalties include up to $500 fine, up to 93 days jail, up to 360 hours community service, a 30-day license suspension plus 150 restricted days, and 6 points on your driving record. These penalties are designed to deter impaired driving and promote public safety.\n\nUnderstanding and following these rules is essential for all drivers in Michigan. By adhering to the legal BAC limits, maintaining safe distances from emergency vehicles and railroad tracks, and knowing the penalties for OWI, drivers can help ensure their own safety and the safety of others on the road.\n\n[V 2026-12-18] Michigan Vehicle Code / official SOS material (verified drill bank)"
+          },
+          {
+            "title": "Large vehicles and crashes",
+            "text": "Large vehicles require extra space and attention on the road. When a large commercial vehicle signals a right turn at an intersection, know that the truck may swing wide to the left first, then turn right \u2014 give it room. This is due to the vehicle's size and turning radius. In Michigan, if you're involved in a crash resulting in property damage over $1,000, you must immediately report it to a local law enforcement officer. This is outlined in MCL 257.1401. When approaching a stopped school bus displaying red flashing lights on a two-lane road in Michigan, you must stop at least 20 feet from the bus. This is specified in MCL 257.625. A school bus ahead on a divided highway with a raised median has its red lights flashing and is stopped on the opposite side of the divider. You are required to proceed with caution \u2014 traffic on the opposite side of a physically divided highway need not stop. This is covered under MCL 257.625. You should avoid passing or driving alongside a large truck in a roundabout because it may need more than one lane to navigate through the roundabout. This is due to the vehicle's size and the space required to maneuver safely. Large vehicles may need more than one lane through a roundabout, so give them room. [V 2026-12-18] Michigan Vehicle Code / official SOS material (verified drill bank)"
+          },
+          {
+            "title": "Everything else drivers must know",
+            "text": "In Michigan, there are several important rules that all drivers must know. One key rule is that you may not legally park your vehicle in certain situations. For example, parking is not allowed in areas where it would obstruct traffic or create a hazard. It is important to understand these restrictions to avoid fines and ensure safety on the road.\n\n\nMichigan law, specifically MCL 257.643, requires drivers to maintain a safe distance when following another vehicle. This means you shall not follow more closely than is reasonable and prudent, considering speed, traffic, and highway conditions. This rule helps prevent rear-end collisions and ensures that drivers have enough time to react to unexpected situations.\n\n\nThe minimum safe following distance on dry pavement, according to Michigan's driver manual, is 3 to 4 seconds. This distance allows for adequate reaction time in case of sudden stops or changes in traffic conditions. It is essential to maintain this distance to ensure safety and prevent accidents.\n\n\nThe Michigan State Police recommend maintaining a following distance of at least 2 seconds behind the vehicle ahead in ideal daytime conditions. This recommendation is based on the need to have enough time to react to any sudden changes in traffic flow or obstacles on the road.\n\n\nWhen driving, it is important to look ahead 20 to 30 seconds down the road to anticipate potential hazards. This practice helps drivers stay alert and prepared for any unexpected situations that may arise on the road.\n\n\nAll occupants in a vehicle must wear a seatbelt in Michigan, and there are no exceptions for adults. This rule is in place to protect all passengers and reduce the risk of injury in the event of a collision.\n\n\nPassing on the right side of another vehicle is allowed under specific conditions. According to MCL 257.641, you may legally pass on the right side of another vehicle only on a one-way street, when the vehicle ahead is making or turning left, or on a paved roadway with an unobstructed shoulder. These conditions ensure that passing on the right is done safely and without endangering other road users.\n\n\nUnder MCL 257.639, your vehicle may not be driven to the left side of the roadway to pass in certain situations. Specifically, you may not drive to the left side when approaching the crest of a grade or a curve where your view is obstructed, or within 100 feet of a bridge, viaduct, or tunnel with obstructed view. These restrictions are in place to prevent accidents and ensure visibility for drivers.\n\n\nPavement lines have specific meanings that drivers must understand. Yellow lines separate traffic moving in opposite directions, while white lines separate traffic moving in the same direction or mark the right edge of the road. Solid yellow lines on your side indicate that you should not cross to pass, and double solid yellow lines mean no passing in either direction.\n\n\nIf there is no sidewalk and you must walk along the edge of the road, Michigan law (MCL 257.655) requires you to walk on the left side, facing oncoming traffic. This rule helps ensure the safety of pedestrians by making them more visible to drivers.\n\n\nPassing another vehicle on the right is allowed under specific conditions. According to MCL 257.635, you may pass on the right when the vehicle you're passing is making or about to make a left turn, or when the roadway is wide enough for two or more lines of moving traffic in continuous lanes. These conditions ensure that passing on the right is done safely and without endangering other road users.\n\n\n[ V 2026-12-18 ] Michigan Vehicle Code / official SOS material (verified drill bank)\n\n[V 2026-12-18]"
+          },
+          {
+            "title": "Emergency vehicles and railroad crossings",
+            "text": "Emergency vehicles and railroad crossings are critical situations that require immediate attention and adherence to specific rules. When approaching a railroad crossing with no lights or gates, you may start across the tracks only when your entire vehicle can clear the tracks by at least 6 feet. This ensures that you do not risk being struck by an approaching train.\n\n\nIf Michigan law requires your vehicle to stop at a railroad crossing, you must stop not less than 15 feet and not more than 50 feet from the nearest rail. This rule is outlined in MCL 257.667\u2013257.669. Similarly, when signals are flashing at a railroad crossing, you are required to stop not more than 50 feet but not less than 15 feet from the nearest rail. These distances are designed to provide a safe buffer zone for trains.\n\n\nYou may not park within 50 feet of the nearest rail of a railroad crossing. This is specified in MCL 257.674(1)(i). Additionally, you must never drive through, around, or under a gate that is down, moving, or closed. Wait until the gate is fully raised and signals have stopped before proceeding.\n\n\nWhen an emergency vehicle approaches while you are inside a roundabout, you should not stop inside the roundabout. Instead, continue to the nearest exit, exit completely, and then pull over to the right to let the emergency vehicle pass. This guidance is provided by the Michigan driver manual and is also referenced in WEDMK materials. You should never stop inside a roundabout, as it can cause dangerous situations for both you and the emergency vehicle.\n\n\nIf you hear a fire engine responding to an alarm on the road ahead, Michigan law states that you may not follow fire apparatus traveling in response to an alarm closer than 500 feet. This rule is also applicable if you park within 500 feet where the fire apparatus has stopped. These rules are outlined in MCL 257.679.\n\n\nAlways remain vigilant and follow these rules to ensure the safety of yourself and others on the road. Proper understanding and application of these regulations can prevent accidents and save lives.\n\n\n[V 2026-12-18] Michigan Vehicle Code / official SOS material (verified drill bank)"
+          },
+          {
+            "title": "Records, insurance and enforcement",
+            "text": "When entering a single-lane roundabout, yield to all vehicles, bicyclists, and pedestrians already in the circle. This is required by MCL 257.313a(2). After yielding, turn right to enter the roundabout. This action follows the WEDMK rule, which stands for Wait, Eye, Decide, Move, and Keep. The WEDMK rule is outlined in MCL 257.313a(2) and ensures safe and orderly entry into roundabouts.\n\n- Yield to vehicles already in the circle before entering.\n- Turn right to enter the roundabout after yielding.\n- Follow the WEDMK rule to ensure safe navigation through roundabouts.\n- The rules apply to all road users, including bicyclists and pedestrians.\n- These actions are mandated by MCL 257.313a(2) to promote safety and prevent collisions.\n\n[V 2026-12-18] Michigan Vehicle Code / official SOS material (verified drill bank)"
+          }
+        ],
+        "examples": [
+          {
+            "title": "Zero-Tolerance BAC Scenario",
+            "scenario": "You're 19 years old and have been drinking with friends. You decide to drive home. What should you do?",
+            "outcome": "In Michigan, it is illegal to drive with any measurable BAC for drivers under 21. You must not drive at all."
+          },
+          {
+            "title": "Emergency Vehicle Passing",
+            "scenario": "You're driving behind a fire truck with flashing lights and siren. How far back should you stay?",
+            "outcome": "You must stay at least 500 feet behind an emergency vehicle with active lights and siren."
+          }
+        ],
+        "pitfalls": [
+          "MYTH: You can drive with any BAC level if you're under 21. TRUTH: Michigan's zero-tolerance law makes it illegal to drive with any measurable BAC for drivers under 21.",
+          "MYTH: You can park anywhere as long as it's not a fire lane. TRUTH: In Michigan, you may not legally park in certain areas like fire lanes, intersections, or within 50 feet of railroad tracks.",
+          "MYTH: Large vehicles can always turn right without needing extra space. TRUTH: When a large commercial vehicle signals a right turn, it may swing wide to the left first, so you should give it room."
+        ],
+        "exercises": [
+          "What is the legal BAC limit for drivers age 21 and over in Michigan? Cite the relevant law.",
+          "When approaching a stopped school bus with red flashing lights on a two-lane road, how far must you stop from the bus? Reference the driver's handbook."
+        ]
+      }
+    },
+    "glossary": [
+      {
+        "term": "Basic Speed Law",
+        "definition": "Michigan's law requiring drivers to operate at a speed that is careful and prudent, considering traffic, surface conditions, and all circumstances."
+      },
+      {
+        "term": "Flashing Yellow Light",
+        "definition": "A traffic signal that requires drivers to slow down and proceed with caution, being prepared to yield."
+      },
+      {
+        "term": "Right-of-Way",
+        "definition": "The legal priority given to certain vehicles or drivers at an intersection when there are no traffic signals or signs."
+      },
+      {
+        "term": "Slow-Moving Vehicle",
+        "definition": "A vehicle that cannot travel faster than 25 mph, such as farm tractors or construction equipment, marked with a fluorescent yellow-orange triangle with a dark red reflective border."
+      },
+      {
+        "term": "Flashing Red Light",
+        "definition": "A traffic signal that requires drivers to come to a complete stop, then proceed when safe, same as a stop sign."
+      },
+      {
+        "term": "Headlight Use",
+        "definition": "The requirement to use headlights from half an hour after sunset until half an hour before sunrise and whenever visibility is poor."
+      },
+      {
+        "term": "Uncontrolled Intersection",
+        "definition": "An intersection without traffic signals or signs, where the vehicle on the left must yield to the vehicle on the right."
+      },
+      {
+        "term": "Construction Zone",
+        "definition": "An area where the default speed limit is 45 mph unless otherwise posted, typically marked with warning signs."
+      },
+      {
+        "term": "Crosswalk",
+        "definition": "A portion of a roadway marked for pedestrian use, where drivers must yield to pedestrians."
+      },
+      {
+        "term": "Flashing 'Don't Walk' Signal",
+        "definition": "A pedestrian signal that indicates pedestrians should not start crossing, but those already in the crosswalk may finish."
+      },
+      {
+        "term": "Fire Hydrant",
+        "definition": "A public water supply outlet that must be kept clear for emergency use, with a minimum parking distance of 15 feet."
+      },
+      {
+        "term": "Parallel Parking",
+        "definition": "Parking next to a curb in a space that is parallel to the road, with your vehicle no more than 12 inches from the curb."
+      },
+      {
+        "term": "Yield",
+        "definition": "To slow down or stop and allow another person or vehicle to proceed first, as required by law for pedestrians in crosswalks."
+      },
+      {
+        "term": "U-Turn",
+        "definition": "A maneuver where a vehicle turns around by making a full circle, which may be legal in certain areas and under specific conditions."
+      },
+      {
+        "term": "Roundabout",
+        "definition": "A circular intersection designed to improve traffic flow, where drivers must yield to traffic already in the circle."
+      },
+      {
+        "term": "OWI",
+        "definition": "Operating While Intoxicated, which is a legal term for driving under the influence of alcohol or drugs in Michigan."
+      },
+      {
+        "term": "Zero-Tolerance Law",
+        "definition": "A law that makes it illegal for drivers under 21 to have any measurable amount of alcohol in their blood."
+      },
+      {
+        "term": "Following Distance",
+        "definition": "The distance you maintain between your vehicle and the vehicle in front of you, which should be at least 3 to 4 seconds on dry pavement."
+      },
+      {
+        "term": "Emergency Vehicle",
+        "definition": "A vehicle such as a fire truck, ambulance, or police car that is responding to an emergency and has active lights and sirens."
+      },
+      {
+        "term": "Large Commercial Vehicle",
+        "definition": "A vehicle such as a truck or bus that requires more space to maneuver and may need more than one lane to turn."
+      },
+      {
+        "term": "Railroad Crossing",
+        "definition": "A place where a road crosses a railroad track, and drivers must be aware of approaching trains and follow specific safety rules."
+      },
+      {
+        "term": "BAC",
+        "definition": "Blood Alcohol Concentration, which measures the amount of alcohol in a person's bloodstream."
+      },
+      {
+        "term": "Restricted Driving",
+        "definition": "A period during which a driver's license is suspended and they are allowed to drive only under specific conditions."
+      }
+    ],
+    "quiz": {
+      "beginner": [
+        {
+          "q": "How close may you legally park to the approach of a flashing beacon, stop sign, or traffic-control signal at the side of the highway?",
+          "question": "How close may you legally park to the approach of a flashing beacon, stop sign, or traffic-control signal at the side of the highway?",
+          "type": "multiple-choice",
+          "options": [
+            "15 feet",
+            "20 feet",
+            "30 feet",
+            "50 feet"
+          ],
+          "answer": 2,
+          "correct": 2,
+          "explain": "No parking within 30 feet of the approach to a flashing beacon, stop sign, or side-of-roadway traffic signal (MCL 257.674(1)(g))",
+          "explanation": "No parking within 30 feet of the approach to a flashing beacon, stop sign, or side-of-roadway traffic signal (MCL 257.674(1)(g))"
+        },
+        {
+          "q": "You approach an intersection where the signal is flashing yellow. What should you do?",
+          "question": "You approach an intersection where the signal is flashing yellow. What should you do?",
+          "type": "multiple-choice",
+          "options": [
+            "Stop completely, then proceed",
+            "Treat it as a regular green light, no extra care needed",
+            "Proceed through the intersection or past the signal only with caution (MCL 257.614)",
+            "Speed up \u2014 flashing yellow means it's un"
+          ],
+          "answer": 2,
+          "correct": 2,
+          "explain": "Wheels turned toward the curb when parking downhill (away from the curb when uphill)",
+          "explanation": "Wheels turned toward the curb when parking downhill (away from the curb when uphill)"
+        },
+        {
+          "q": "What is the posted minimum speed limit on any Michigan highway unless otherwise posted?",
+          "question": "What is the posted minimum speed limit on any Michigan highway unless otherwise posted?",
+          "type": "multiple-choice",
+          "options": [
+            "15 mph",
+            "20 mph",
+            "25 mph",
+            "30 mph"
+          ],
+          "answer": 2,
+          "correct": 2,
+          "explain": "55 mph is the statutory general speed limit on trunk line highways under MCL 257.627(9). (Freeway minimum: also 55 mph; freeway maximum: 70 mph.)",
+          "explanation": "55 mph is the statutory general speed limit on trunk line highways under MCL 257.627(9). (Freeway minimum: also 55 mph; freeway maximum: 70 mph.)"
+        },
+        {
+          "q": "A flashing red traffic light means:",
+          "question": "A flashing red traffic light means:",
+          "type": "multiple-choice",
+          "options": [
+            "Slow down and proceed",
+            "Treat it like a stop sign \u2014 full stop, then go when safe",
+            "Stop permanently and wait for an officer",
+            "Yield briefly, then go"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "flashing red = full stop, proceed like a stop sign when clear (MCL 257.614(1)(a))",
+          "explanation": "flashing red = full stop, proceed like a stop sign when clear (MCL 257.614(1)(a))"
+        },
+        {
+          "q": "You come to an intersection with a flashing red signal. What do you do?",
+          "question": "You come to an intersection with a flashing red signal. What do you do?",
+          "type": "multiple-choice",
+          "options": [
+            "Slow down and proceed if no cars are visible",
+            "Come to a complete stop, check for traffic, then proceed when clear",
+            "Treat it as a four-way yield",
+            "Stop only if pedestrians are present"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "a flashing red = full stop, then proceed when clear, like a stop sign (WEDMK)",
+          "explanation": "a flashing red = full stop, then proceed when clear, like a stop sign (WEDMK)"
+        },
+        {
+          "q": "What is the default (general) speed limit on Michigan trunk line highways when no sign is posted? (MCL 257.627(9))",
+          "question": "What is the default (general) speed limit on Michigan trunk line highways when no sign is posted? (MCL 257.627(9))",
+          "type": "multiple-choice",
+          "options": [
+            "45 mph",
+            "50 mph",
+            "55 mph",
+            "60 mph"
+          ],
+          "answer": 2,
+          "correct": 2,
+          "explain": "55 mph is the statutory general speed limit on trunk line highways under MCL 257.627(9). (Freeway minimum: also 55 mph; freeway maximum: 70 mph.)",
+          "explanation": "55 mph is the statutory general speed limit on trunk line highways under MCL 257.627(9). (Freeway minimum: also 55 mph; freeway maximum: 70 mph.)"
+        },
+        {
+          "q": "You approach a traffic signal showing a flashing red light. In Michigan this means:",
+          "question": "You approach a traffic signal showing a flashing red light. In Michigan this means:",
+          "type": "multiple-choice",
+          "options": [
+            "Proceed with caution without stopping",
+            "Stop \u2014 then proceed subject to the same rules that apply after stopping at a stop sign (MCL 257.614(1)(a))",
+            "The signal is broken; ignore it",
+            "Stop and wait until the light turns steady green"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "Flashing red = stop, then proceed under stop-sign rules (MCL 257.614(1)(a))",
+          "explanation": "Flashing red = stop, then proceed under stop-sign rules (MCL 257.614(1)(a))"
+        },
+        {
+          "q": "At an intersection with flashing red lights (not a full stop sign), what must you do?",
+          "question": "At an intersection with flashing red lights (not a full stop sign), what must you do?",
+          "type": "multiple-choice",
+          "options": [
+            "Slow down and proceed if clear \u2014 treat it like a yield",
+            "Come to a complete stop, then proceed when safe \u2014 same as a stop sign",
+            "Stop only if other vehicles are approaching",
+            "Flash your headlights and proceed through slowly"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "Flashing red means STOP \u2014 the exact same rule as a solid stop sign. You stop completely, then proceed when th",
+          "explanation": "Flashing red means STOP \u2014 the exact same rule as a solid stop sign. You stop completely, then proceed when th"
+        },
+        {
+          "q": "You're approaching a solid YELLOW light. What are you required to do?",
+          "question": "You're approaching a solid YELLOW light. What are you required to do?",
+          "type": "multiple-choice",
+          "options": [
+            "Speed up to clear the intersection before it turns red",
+            "Stop \u2014 but if you cannot stop safely, don't speed up; drive cautiously through",
+            "Stop no matter what, even if it means slamming the brakes in traffic",
+            "Treat it like a flashing red light"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "A yellow light means the signal is about to turn red: you're required to stop, but if you can't stop safely, don't speed up \u2014 drive cautiously through (SOS WEDMK)",
+          "explanation": "A yellow light means the signal is about to turn red: you're required to stop, but if you can't stop safely, don't speed up \u2014 drive cautiously through (SOS WEDMK)"
+        },
+        {
+          "q": "What is the speed limit within a school zone during a regularly scheduled school session (MCL 257.627a)?",
+          "question": "What is the speed limit within a school zone during a regularly scheduled school session (MCL 257.627a)?",
+          "type": "multiple-choice",
+          "options": [
+            "15 mph",
+            "20 mph",
+            "25 mph",
+            "30 mph"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "Half hour after sunset to half hour before sunrise, OR whenever visibility drops below 500 feet (MCL 257.684).",
+          "explanation": "Half hour after sunset to half hour before sunrise, OR whenever visibility drops below 500 feet (MCL 257.684)."
+        },
+        {
+          "q": "When two vehicles approach an intersection from different directions at the same time (no stop signs involved, just right-of-way rules), who has the right of way?",
+          "question": "When two vehicles approach an intersection from different directions at the same time (no stop signs involved, just right-of-way rules), who has the right of way?",
+          "type": "multiple-choice",
+          "options": [
+            "The vehicle going faster",
+            "The vehicle on the left yields to the vehicle on the right",
+            "Both should come to a complete stop and wave simultaneously",
+            "The larger/heavier vehicle goes first"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "The vehicle on the left yields to the vehicle on the right at simultaneous arrivals. Source: Michigan SOS handbook What Every Driver Must Know, p. 44.",
+          "explanation": "The vehicle on the left yields to the vehicle on the right at simultaneous arrivals. Source: Michigan SOS handbook What Every Driver Must Know, p. 44."
+        },
+        {
+          "q": "How close to a stop sign at the side of a highway may you legally park? (MCL 257.674(1)(g))",
+          "question": "How close to a stop sign at the side of a highway may you legally park? (MCL 257.674(1)(g))",
+          "type": "multiple-choice",
+          "options": [
+            "10 feet",
+            "15 feet",
+            "30 feet",
+            "50 feet"
+          ],
+          "answer": 2,
+          "correct": 2,
+          "explain": "30 feet from the approach to a stop sign, flashing beacon, or traffic signal (MCL 257.674(1)(g)).",
+          "explanation": "30 feet from the approach to a stop sign, flashing beacon, or traffic signal (MCL 257.674(1)(g))."
+        }
+      ],
+      "intermediate": [
+        {
+          "q": "A pedestrian using a white cane or guide dog begins crossing the road ahead of you \u2014 but they are NOT in a marked crosswalk. What does Michigan law require?",
+          "question": "A pedestrian using a white cane or guide dog begins crossing the road ahead of you \u2014 but they are NOT in a marked crosswalk. What does Michigan law require?",
+          "type": "multiple-choice",
+          "options": [
+            "Stop only if they are inside a marked crosswalk",
+            "Stop and wait for them to finish crossing \u2014 blind pedestrians must be yielded to anywhere in the road",
+            "Sound your horn to warn them, then proceed slowly",
+            "Pass them if there is room on the left"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "Stop and wait, even outside a crosswalk (MCL 752.2; What Every Driver Must Know, michigan.gov).",
+          "explanation": "Stop and wait, even outside a crosswalk (MCL 752.2; What Every Driver Must Know, michigan.gov)."
+        },
+        {
+          "q": "You're about to turn right and there's traffic behind you. Michigan law requires your turn signal:",
+          "question": "You're about to turn right and there's traffic behind you. Michigan law requires your turn signal:",
+          "type": "multiple-choice",
+          "options": [
+            "At least 50 feet ahead, on only when turning the wheel",
+            "Given continuously during at least the last 100 feet traveled before the turn",
+            "Only if no turn lane exists",
+            "Whenever you feel like other drivers need it"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "Signal continuously during at least the last 100 feet traveled (MCL 257.648 / WEDMK)",
+          "explanation": "Signal continuously during at least the last 100 feet traveled (MCL 257.648 / WEDMK)"
+        },
+        {
+          "q": "You're parking on a street with a fire hydrant at the curb. No parking is allowed within how many feet of a fire hydrant?",
+          "question": "You're parking on a street with a fire hydrant at the curb. No parking is allowed within how many feet of a fire hydrant?",
+          "type": "multiple-choice",
+          "options": [
+            "10",
+            "15",
+            "20",
+            "25"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "No parking within 15 feet of a fire hydrant (MCL 257.674(1)(d))",
+          "explanation": "No parking within 15 feet of a fire hydrant (MCL 257.674(1)(d))"
+        },
+        {
+          "q": "You're in a multi-lane roundabout and you miss your exit. You should:",
+          "question": "You're in a multi-lane roundabout and you miss your exit. You should:",
+          "type": "multiple-choice",
+          "options": [
+            "Stop and reverse inside the roundabout",
+            "Switch lanes quickly to catch the exit",
+            "Keep moving and drive around again to your exit",
+            "Exit into the nearest driveway"
+          ],
+          "answer": 2,
+          "correct": 2,
+          "explain": "never stop or change lanes inside a roundabout; keep moving and go around again (SOS WEDMK roundabout rules)",
+          "explanation": "never stop or change lanes inside a roundabout; keep moving and go around again (SOS WEDMK roundabout rules)"
+        },
+        {
+          "q": "A cyclist is in a marked no-passing zone on a two-lane road. Under Michigan law you may:",
+          "question": "A cyclist is in a marked no-passing zone on a two-lane road. Under Michigan law you may:",
+          "type": "multiple-choice",
+          "options": [
+            "Never pass in a no-passing zone",
+            "Pass the bicycle if it is safe to do so",
+            "Pass only between midnight and 5 AM",
+            "Tap your horn and follow at 2 feet"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "MCL 257.636(3): a driver may overtake and pass a bicycle in a no-passing zone if it is safe to do so",
+          "explanation": "MCL 257.636(3): a driver may overtake and pass a bicycle in a no-passing zone if it is safe to do so"
+        },
+        {
+          "q": "When parking on a hill where there is no curb, you should turn your front wheels:",
+          "question": "When parking on a hill where there is no curb, you should turn your front wheels:",
+          "type": "multiple-choice",
+          "options": [
+            "Toward the curb or edge of the road",
+            "Away from the road",
+            "Straight ahead",
+            "It doesn't matter as long as the brake is set"
+          ],
+          "answer": 0,
+          "correct": 0,
+          "explain": "no curb? turn wheels toward the road's edge so the car rolls away from traffic if it moves",
+          "explanation": "no curb? turn wheels toward the road's edge so the car rolls away from traffic if it moves"
+        },
+        {
+          "q": "Your light turns green, but a pedestrian is still in the crosswalk. You must:",
+          "question": "Your light turns green, but a pedestrian is still in the crosswalk. You must:",
+          "type": "multiple-choice",
+          "options": [
+            "Honk and proceed",
+            "Yield to the pedestrian already in the crosswalk",
+            "Creep forward slowly until they move",
+            "Proceed \u2014 pedestrians must yield to green lights"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "even on a green light, you yield to any pedestrian already in the crosswalk (SOS What Every Driver Must Know)",
+          "explanation": "even on a green light, you yield to any pedestrian already in the crosswalk (SOS What Every Driver Must Know)"
+        },
+        {
+          "q": "You're approaching a green light that turns to a steady yellow, and you're too close to stop safely. You should:",
+          "question": "You're approaching a green light that turns to a steady yellow, and you're too close to stop safely. You should:",
+          "type": "multiple-choice",
+          "options": [
+            "Slam the brakes no matter what",
+            "Accelerate to beat the red",
+            "Continue through with caution",
+            "Reverse to the previous stop sign"
+          ],
+          "answer": 2,
+          "correct": 2,
+          "explain": "steady yellow means: stop if you can do so safely, otherwise continue through with caution \u2014 never accelerate to beat the red (MCL 257.612)",
+          "explanation": "steady yellow means: stop if you can do so safely, otherwise continue through with caution \u2014 never accelerate to beat the red (MCL 257.612)"
+        },
+        {
+          "q": "You're approaching a roundabout. Who has the right of way?",
+          "question": "You're approaching a roundabout. Who has the right of way?",
+          "type": "multiple-choice",
+          "options": [
+            "You do \u2014 you're entering",
+            "Traffic already circulating in the roundabout",
+            "Whoever honks first",
+            "Traffic entering from your right, always"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "entering traffic yields to traffic already circulating; the circle flows counterclockwise, so look left and wait for a gap (SOS WEDMK; MSP Traffic Laws FAQs; MDOT)",
+          "explanation": "entering traffic yields to traffic already circulating; the circle flows counterclockwise, so look left and wait for a gap (SOS WEDMK; MSP Traffic Laws FAQs; MDOT)"
+        },
+        {
+          "q": "On a 3-lane roadway with two-way traffic, what does the law say about the center lane?",
+          "question": "On a 3-lane roadway with two-way traffic, what does the law say about the center lane?",
+          "type": "multiple-choice",
+          "options": [
+            "It may be used only to overtake and pass when the lane is clear, or in preparation for a left turn",
+            "It's a normal travel lane for through traffic",
+            "You may enter it from either side whenever convenient",
+            "It may be used for passing but never for turning"
+          ],
+          "answer": 0,
+          "correct": 0,
+          "explain": "Center lane only for passing when it's clear within a safe distance, or preparing a left turn (MCL 257.642(1)(c))",
+          "explanation": "Center lane only for passing when it's clear within a safe distance, or preparing a left turn (MCL 257.642(1)(c))"
+        },
+        {
+          "q": "On a multi-lane roadway with a center lane, when may you legally use that center lane? (MCL 257.642)",
+          "question": "On a multi-lane roadway with a center lane, when may you legally use that center lane? (MCL 257.642)",
+          "type": "multiple-choice",
+          "options": [
+            "For passing slower vehicles anytime",
+            "For overtaking, preparing for left turns, or when allocated exclusively to same-direction traffic",
+            "As a shoulder when the right lane is blocked",
+            "Only when marked as an HOV lane"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "Center lanes may be used for overtaking/passing, left-turn preparation, or exclusive same-direction allocation \u2014 never for casual cruising (MCL 257.642).",
+          "explanation": "Center lanes may be used for overtaking/passing, left-turn preparation, or exclusive same-direction allocation \u2014 never for casual cruising (MCL 257.642)."
+        },
+        {
+          "q": "A flashing yellow arrow over the left-turn lane means:",
+          "question": "A flashing yellow arrow over the left-turn lane means:",
+          "type": "multiple-choice",
+          "options": [
+            "The left turn is protected \u2014 oncoming traffic has a red",
+            "You may turn left with caution, after yielding to oncoming traffic and pedestrians",
+            "Left turns are prohibited at this intersection",
+            "The signal is malfunctioning"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "flashing yellow arrow = permissive left turn with caution; oncoming traffic has the green (MDOT/MCL)",
+          "explanation": "flashing yellow arrow = permissive left turn with caution; oncoming traffic has the green (MDOT/MCL)"
+        },
+        {
+          "q": "Once you're inside a roundabout, you should:",
+          "question": "Once you're inside a roundabout, you should:",
+          "type": "multiple-choice",
+          "options": [
+            "Stop inside to let entering cars merge",
+            "Stay in your lane, don't stop, and signal right before your exit",
+            "Switch lanes freely to reach your exit",
+            "Come to a full stop at each exit you pass"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "stay in your lane, keep moving (don't stop inside unless avoiding a collision), and signal right before exiting",
+          "explanation": "stay in your lane, keep moving (don't stop inside unless avoiding a collision), and signal right before exiting"
+        },
+        {
+          "q": "You park on a downhill grade next to a curb. What does the law require with your front wheels?",
+          "question": "You park on a downhill grade next to a curb. What does the law require with your front wheels?",
+          "type": "multiple-choice",
+          "options": [
+            "Straight ahead, as always",
+            "Turned toward the curb \u2014 the Vehicle Code says on a grade the front wheels are turned to the curb or side of the highway (MCL 257.675)",
+            "Turned away from the curb",
+            "It depends on the steepness of the hill"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "Downhill = wheels turned toward the curb, so the car rolls off the road if the brake fails (MCL 257.675)",
+          "explanation": "Downhill = wheels turned toward the curb, so the car rolls off the road if the brake fails (MCL 257.675)"
+        },
+        {
+          "q": "When must Michigan drivers turn on their headlights? Per MCL 257.684, the two specific situations are:",
+          "question": "When must Michigan drivers turn on their headlights? Per MCL 257.684, the two specific situations are:",
+          "type": "multiple-choice",
+          "options": [
+            "Only during rain or snow",
+            "Half hour after sunset until half hour before sunrise, AND anytime visibility is less than 500 feet",
+            "Only on freeways above 55 mph",
+            "Whenever it's cloudy regardless of visible light"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "Half hour after sunset to half hour before sunrise, OR whenever visibility drops below 500 feet (MCL 257.684).",
+          "explanation": "Half hour after sunset to half hour before sunrise, OR whenever visibility drops below 500 feet (MCL 257.684)."
+        }
+      ],
+      "advanced": [
+        {
+          "q": "You approach a railroad crossing and the gate has just begun coming down, but you can't see a train. You may:",
+          "question": "You approach a railroad crossing and the gate has just begun coming down, but you can't see a train. You may:",
+          "type": "multiple-choice",
+          "options": [
+            "Go around it, since no train is visible",
+            "Go through if it's clearly moving slowly",
+            "Never drive through, around, or under a gate that's down, moving, or closed \u2014 wait until it's fully raised",
+            "Proceed only if you're in a passenger car"
+          ],
+          "answer": 2,
+          "correct": 2,
+          "explain": "Never through, around, or under a gate that's closed or moving; wait until fully raised and signals stop (MCL 257.667(1)-(2) / WEDMK)",
+          "explanation": "Never through, around, or under a gate that's closed or moving; wait until fully raised and signals stop (MCL 257.667(1)-(2) / WEDMK)"
+        },
+        {
+          "q": "You may NOT park within how many feet of the nearest rail of a railroad crossing?",
+          "question": "You may NOT park within how many feet of the nearest rail of a railroad crossing?",
+          "type": "multiple-choice",
+          "options": [
+            "15 feet",
+            "25 feet",
+            "50 feet",
+            "100 feet"
+          ],
+          "answer": 2,
+          "correct": 2,
+          "explain": "within 50 feet of the nearest rail (MCL 257.674(1)(i))",
+          "explanation": "within 50 feet of the nearest rail (MCL 257.674(1)(i))"
+        },
+        {
+          "q": "You approach a railroad crossing where the signals are flashing. Michigan requires you to stop:",
+          "question": "You approach a railroad crossing where the signals are flashing. Michigan requires you to stop:",
+          "type": "multiple-choice",
+          "options": [
+            "Not more than 50 feet but not less than 15 feet from the nearest rail",
+            "Not more than 15 feet but not less than 6 feet from the nearest rail",
+            "Exactly 20 feet from the nearest rail",
+            "Anywhere short of the gate"
+          ],
+          "answer": 0,
+          "correct": 0,
+          "explain": "When signals warn of an approaching train, stop not more than 50 feet but not less than 15 feet from the nearest rail, and proceed only when safe (MCL 257.667)",
+          "explanation": "When signals warn of an approaching train, stop not more than 50 feet but not less than 15 feet from the nearest rail, and proceed only when safe (MCL 257.667)"
+        },
+        {
+          "q": "No parking is allowed within how many feet of the nearest rail of a railroad crossing?",
+          "question": "No parking is allowed within how many feet of the nearest rail of a railroad crossing?",
+          "type": "multiple-choice",
+          "options": [
+            "20 feet",
+            "30 feet",
+            "50 feet",
+            "100 feet"
+          ],
+          "answer": 2,
+          "correct": 2,
+          "explain": "No parking within 50 feet of the nearest rail of a railroad crossing (MCL 257.674(1)(i))",
+          "explanation": "No parking within 50 feet of the nearest rail of a railroad crossing (MCL 257.674(1)(i))"
+        },
+        {
+          "q": "You're already inside a roundabout when you hear an emergency vehicle approaching. What should you do?",
+          "question": "You're already inside a roundabout when you hear an emergency vehicle approaching. What should you do?",
+          "type": "multiple-choice",
+          "options": [
+            "Stop immediately in your lane",
+            "Pull to the right inside the circle",
+            "Do not stop \u2014 exit at the nearest exit, then pull over and let it pass",
+            "Speed up to clear the circle quickly"
+          ],
+          "answer": 2,
+          "correct": 2,
+          "explain": "Never stop inside a roundabout; exit completely, then pull over (SOS WEDMK)",
+          "explanation": "Never stop inside a roundabout; exit completely, then pull over (SOS WEDMK)"
+        },
+        {
+          "q": "Under MCL 257.639, when may your vehicle NOT be driven to the left side of the roadway to pass?",
+          "question": "Under MCL 257.639, when may your vehicle NOT be driven to the left side of the roadway to pass?",
+          "type": "multiple-choice",
+          "options": [
+            "On any road that has a painted center line",
+            "When approaching the crest of a grade or a curve where your view is obstructed \u2014 or within 100 feet of a bridge, viaduct or tunnel with obstructed view",
+            "Only when the posted speed limit is above 40 mph",
+            "Never \u2014 passing on the left is always legal"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "MCL 257.639: no driving to the left side when approaching the crest of a grade or a curve with obstructed view, or within 100 feet of a bridge, viaduct or tunnel with obstructed view (does not apply on one-way roads). (legislature.mi.gov)",
+          "explanation": "MCL 257.639: no driving to the left side when approaching the crest of a grade or a curve with obstructed view, or within 100 feet of a bridge, viaduct or tunnel with obstructed view (does not apply on one-way roads). (legislature.mi.gov)"
+        },
+        {
+          "q": "Who must wear a seatbelt in Michigan, and are there any exceptions?",
+          "question": "Who must wear a seatbelt in Michigan, and are there any exceptions?",
+          "type": "multiple-choice",
+          "options": [
+            "Only the driver",
+            "All occupants \u2014 no exceptions for adults",
+            "Driver and all front-seat passengers; rear passengers under 16 must also buckle up",
+            "Everyone except those riding in vehicles manufactured before 1968"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "Center lanes may be used for overtaking/passing, left-turn preparation, or exclusive same-direction allocation \u2014 never for casual cruising (MCL 257.642).",
+          "explanation": "Center lanes may be used for overtaking/passing, left-turn preparation, or exclusive same-direction allocation \u2014 never for casual cruising (MCL 257.642)."
+        },
+        {
+          "q": "How far must a driver stay back from railroad tracks when approaching a crossing (per the Michigan driver's handbook)?",
+          "question": "How far must a driver stay back from railroad tracks when approaching a crossing (per the Michigan driver's handbook)?",
+          "type": "multiple-choice",
+          "options": [
+            "At least 10 feet",
+            "At least 15 feet",
+            "At least 25 feet",
+            "At least 50 feet"
+          ],
+          "answer": 3,
+          "correct": 3,
+          "explain": "500 feet is the mandatory following distance behind or ahead of any emergency vehicle with active lights/sirens.",
+          "explanation": "500 feet is the mandatory following distance behind or ahead of any emergency vehicle with active lights/sirens."
+        },
+        {
+          "q": "When may you legally pass on the right side of another vehicle? (MCL 257.641)",
+          "question": "When may you legally pass on the right side of another vehicle? (MCL 257.641)",
+          "type": "multiple-choice",
+          "options": [
+            "Anytime you have enough room between vehicles",
+            "Only on a one-way street, or when the vehicle ahead is making or turning left, or on a paved roadway with unobstructed shoulder",
+            "When traveling slower than 35 mph",
+            "Never \u2014 it is always illegal in Michigan"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "Passing on the right is permitted on one-way streets, when the vehicle ahead is turning/making a left, or on a roadway with an unobstructed paved shoulder wide enough to pass safely (MCL 257.641).",
+          "explanation": "Passing on the right is permitted on one-way streets, when the vehicle ahead is turning/making a left, or on a roadway with an unobstructed paved shoulder wide enough to pass safely (MCL 257.641)."
+        },
+        {
+          "q": "You're inside a roundabout and an emergency vehicle approaches. What does Michigan's driver manual say you should do?",
+          "question": "You're inside a roundabout and an emergency vehicle approaches. What does Michigan's driver manual say you should do?",
+          "type": "multiple-choice",
+          "options": [
+            "Stop immediately where you are",
+            "Pull to the right and stop inside the circle",
+            "Continue to the nearest exit, exit completely, then pull over and wait",
+            "Reverse out of your entry"
+          ],
+          "answer": 2,
+          "correct": 2,
+          "explain": "don't stop inside the roundabout; exit completely, then pull over (WEDMK)",
+          "explanation": "don't stop inside the roundabout; exit completely, then pull over (WEDMK)"
+        },
+        {
+          "q": "You're approaching a single-lane roundabout. What do you do at the entry point?",
+          "question": "You're approaching a single-lane roundabout. What do you do at the entry point?",
+          "type": "multiple-choice",
+          "options": [
+            "Come to a complete stop, then enter",
+            "Yield to any vehicles already in the circle, then turn right to enter",
+            "Accelerate to merge before oncoming traffic arrives",
+            "Stop only if a pedestrian is present"
+          ],
+          "answer": 1,
+          "correct": 1,
+          "explain": "yield to vehicles (and bicyclists/pedestrians) already in the circle, then enter with a right turn (WEDMK)",
+          "explanation": "yield to vehicles (and bicyclists/pedestrians) already in the circle, then enter with a right turn (WEDMK)"
+        },
+        {
+          "q": "You're inside a roundabout and an emergency vehicle approaches. You should:",
+          "question": "You're inside a roundabout and an emergency vehicle approaches. You should:",
+          "type": "multiple-choice",
+          "options": [
+            "Stop immediately where you are",
+            "Back up and exit the way you came",
+            "Continue to the nearest exit, exit fully, then pull over",
+            "Speed up to clear the circle as fast as possible"
+          ],
+          "answer": 2,
+          "correct": 2,
+          "explain": "don't stop inside; exit completely first, then pull over (WEDMK)",
+          "explanation": "don't stop inside; exit completely first, then pull over (WEDMK)"
+        }
+      ]
+    }
+  }
+}

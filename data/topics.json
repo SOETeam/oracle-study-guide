@@ -280,6 +280,29 @@
         "Advice Lines & Specialty Help",
         "When Free Aid Can't Take It"
       ]
+    },
+    {
+      "id": "permit-test-mi",
+      "name": "Permit Test \u2014 MI Road Rules",
+      "icon": "\ud83d\udea6",
+      "description": "Michigan permit knowledge-test drill: road rules with verified keys and MCL citations",
+      "subtopics": [
+        "Speed limits",
+        "Seeing and being seen: headlights and visibility",
+        "Traffic signals and lights",
+        "Right-of-way and yielding",
+        "Pedestrians",
+        "Parking restrictions",
+        "Turns, U-turns and lanes",
+        "Bicycles",
+        "Passing and hill parking",
+        "Roundabouts",
+        "Alcohol and drugged driving (OWI / zero tolerance)",
+        "Large vehicles and crashes",
+        "Everything else drivers must know",
+        "Emergency vehicles and railroad crossings",
+        "Records, insurance and enforcement"
+      ]
     }
   ]
 }
